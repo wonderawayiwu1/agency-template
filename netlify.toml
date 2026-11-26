@@ -3,6 +3,9 @@
   publish = "."
   functions = "netlify/functions"
 
+[functions]
+  included_files = ["chatbot/knowledge/*.json"]
+
 # Serve the custom 404 page for missing routes.
 # Netlify Functions under /.netlify/functions/* are handled separately.
 [[redirects]]
