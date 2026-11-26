@@ -4,710 +4,1524 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="FoxyMoron is an award-winning creative agency specializing in modern web design, branding, and digital experiences.">
-    <meta name="keywords" content="creative agency, web design, branding, digital marketing, animation">
-    <meta name="author" content="FoxyMoron Creative Agency">
-    <meta property="og:title" content="FoxyMoron | Award-Winning Creative Agency">
-    <meta property="og:description" content="Modern creative agency with stunning animations and innovative designs.">
+    <title>WonderTech Solutions | Web Development, AI & Custom Software</title>
+    <meta name="description" content="WonderTech Solutions builds modern websites, custom software, mobile applications, AI-powered solutions and business automation systems for businesses in Ghana and beyond.">
+    <meta name="keywords" content="website development in Ghana, web application development, custom software development, mobile app development, AI chatbot development, AI integration, AI agents, business process automation, Power BI dashboards, WonderTech Solutions">
+    <meta name="author" content="WonderTech Solutions">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#080D19">
+    <meta name="color-scheme" content="dark">
+
+    <!--
+      SEO CONFIG — update before launch
+      Replace every occurrence of YOUR-PRODUCTION-DOMAIN.example with the final production origin
+      (scheme + host only, no trailing path), e.g. https://www.example.com
+      Do not leave localhost, Netlify preview URLs, or invented domains in production.
+    -->
+    <!-- Canonical URL: must use the final production domain before launch. -->
+    <link rel="canonical" href="https://YOUR-PRODUCTION-DOMAIN.example/">
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="WonderTech Solutions">
+    <meta property="og:title" content="WonderTech Solutions | Web Development, AI & Custom Software">
+    <meta property="og:description" content="WonderTech Solutions builds modern websites, custom software, mobile applications, AI-powered solutions and business automation systems for businesses in Ghana and beyond.">
     <meta property="og:type" content="website">
-    <title>FoxyMoron | Award-Winning Creative Agency</title>
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:url" content="https://YOUR-PRODUCTION-DOMAIN.example/">
+    <meta property="og:image" content="https://YOUR-PRODUCTION-DOMAIN.example/assets/images/og-wondertech-solutions.png">
+    <meta property="og:image:alt" content="WonderTech Solutions — Engineering intelligent digital solutions">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WonderTech Solutions | Web Development, AI & Custom Software">
+    <meta name="twitter:description" content="Modern websites, custom software, mobile apps, AI solutions and business automation for businesses in Ghana and beyond.">
+    <meta name="twitter:image" content="https://YOUR-PRODUCTION-DOMAIN.example/assets/images/og-wondertech-solutions.png">
+    <meta name="twitter:image:alt" content="WonderTech Solutions — Engineering intelligent digital solutions">
+    <!-- Optional: add twitter:site / twitter:creator once official handles exist -->
+
+    <!-- Favicons -->
+    <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/brand/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" sizes="180x180">
+    <link rel="manifest" href="site.webmanifest">
+
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="styles.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preload" href="script.js" as="script">
 </head>
 
 <body>
     <!-- Skip to main content link -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Preloader -->
-    <div class="preloader">
-        <div class="preloader-content">
-            <div class="fox-logo">
-                <span class="logo-text">FOXY</span>
-                <span class="logo-accent">MORON</span>
-            </div>
-            <div class="progress-bar">
-                <div class="progress-fill"></div>
-            </div>
-            <div class="loading-text">Loading...</div>
-        </div>
-    </div>
-
-    <!-- Custom Cursor -->
-    <div class="cursor"></div>
-    <div class="cursor-follower"></div>
-
     <!-- Navigation -->
     <header class="header">
         <nav class="navbar" role="navigation" aria-label="Main navigation">
             <div class="logo">
-                <a href="#" aria-label="FoxyMoron home">
-                    <span class="logo-main">FOXY</span><span class="logo-highlight">MORON</span>
+                <a href="#home" class="brand-lockup" aria-label="WonderTech Solutions home">
+                    <img
+                        src="assets/brand/wondertech-logo-light.svg"
+                        alt="WonderTech Solutions"
+                        class="brand-logo brand-logo--nav"
+                        width="200"
+                        height="40"
+                    >
                 </a>
             </div>
-            <div class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNav">
                 <span aria-hidden="true"></span>
                 <span aria-hidden="true"></span>
                 <span aria-hidden="true"></span>
-            </div>
-            <ul class="nav-menu">
+            </button>
+
+            <ul class="nav-menu" id="primaryNav">
                 <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">Culture</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
                 <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#work" class="nav-link">Work</a></li>
-                <li><a href="#awards" class="nav-link">Awards</a></li>
-                <li><a href="#contact" class="nav-link">Connect</a></li>
+                <li><a href="#solutions" class="nav-link">Solutions</a></li>
+                <li><a href="#work" class="nav-link">Our Work</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-menu-cta">
+                    <a href="#contact" class="cta-button">
+                        <span class="btn-text">Start a Project</span>
+                        <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+                    </a>
+                </li>
             </ul>
-            <div class="nav-social">
-                <a href="https://instagram.com" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
-                <a href="https://linkedin.com" target="_blank" class="social-icon"><i
-                        class="fab fa-linkedin-in"></i></a>
-                <a href="https://twitter.com" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
-            </div>
+
+            <a href="#contact" class="nav-cta cta-button">
+                <span class="btn-text">Start a Project</span>
+                <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+            </a>
         </nav>
     </header>
 
     <!-- Hero Section -->
     <main id="main-content">
-    <section class="hero" id="home">
-        <div class="hero-bg">
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="hero-orb hero-orb--blue"></div>
+            <div class="hero-orb hero-orb--cyan"></div>
+            <div class="hero-orb hero-orb--violet"></div>
             <div class="gradient-overlay"></div>
             <div class="noise-overlay"></div>
+            <div class="hero-grid-lines"></div>
         </div>
+
         <div class="hero-content">
             <div class="hero-text">
-                <div class="hero-tagline">Creative Agency</div>
-                <h1 class="hero-title">
-                    <span class="line">
-                        <span class="word" data-delay="0">We</span>
-                        <span class="word" data-delay="1">Create</span>
-                    </span>
-                    <span class="line">
-                        <span class="word highlight" data-delay="2">Digital</span>
-                        <span class="word" data-delay="3">Ideas</span>
-                    </span>
-                </h1>
-                <p class="hero-subtitle">
-                    <span class="subtitle-line">Award-winning creative agency crafting</span>
-                    <span class="subtitle-line">digital experiences that captivate</span>
-                    <span class="subtitle-line">and drive results.</span>
+                <div class="hero-availability hero-reveal" style="--reveal-delay: 0.05s">
+                    <span class="availability-dot" aria-hidden="true"></span>
+                    <span>Available for new projects · Ghana &amp; International</span>
+                </div>
+
+                <p class="hero-eyebrow hero-reveal" style="--reveal-delay: 0.12s">
+                    SOFTWARE ENGINEERING · AI · DIGITAL INNOVATION
                 </p>
-                <div class="hero-cta-group">
-                    <a href="#work" class="cta-button">
-                        <span class="btn-text">View Our Work</span>
-                        <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+
+                <h1 id="hero-heading" class="hero-title hero-reveal" style="--reveal-delay: 0.25s">
+                    We Engineer the Technology That Moves Your Business Forward.
+                </h1>
+
+                <p class="hero-subtitle hero-reveal" style="--reveal-delay: 0.4s">
+                    From modern business websites and custom software to mobile apps, AI integration, and workflow automation — practical engineering built directly with you from idea to launch.
+                </p>
+
+                <div class="hero-cta-group hero-reveal" style="--reveal-delay: 0.55s">
+                    <a href="#contact" class="cta-button">
+                        <span class="btn-text">Start a Project</span>
+                        <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
                     </a>
-                    <a href="#contact" class="cta-button secondary">
-                        <span class="btn-text">Get in Touch</span>
+                    <a href="#work" class="cta-button secondary">
+                        <span class="btn-text">Explore Selected Work</span>
                     </a>
                 </div>
+
+                <ul class="hero-capabilities hero-reveal" style="--reveal-delay: 0.7s" aria-label="Core capabilities">
+                    <li>SOFTWARE ENGINEERING</li>
+                    <li>ARTIFICIAL INTELLIGENCE</li>
+                    <li>BUSINESS AUTOMATION</li>
+                    <li>DATA INTELLIGENCE</li>
+                </ul>
+
+                <p class="hero-location hero-reveal" style="--reveal-delay: 0.85s">
+                    Founder-led engineering studio · Direct collaboration, zero middlemen
+                </p>
             </div>
-            <div class="hero-visual">
-                <div class="floating-shapes">
-                    <div class="shape shape-1"></div>
-                    <div class="shape shape-2"></div>
-                    <div class="shape shape-3"></div>
-                    <div class="shape shape-4"></div>
+
+            <div class="hero-visual hero-reveal" style="--reveal-delay: 0.45s" aria-hidden="true">
+                <div class="hero-visual-glow"></div>
+
+                <!-- Floating accent cards -->
+                <div class="float-card float-card--status">
+                    <span class="status-dot"></span>
+                    <span>Direct engineering delivery</span>
                 </div>
-                <div class="hero-image-box" style="
-    border: 3px solid var(--accent-rose);
-                ">
-                    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=800&q=100&auto=format"
-                        alt="Creative wireframe and design process">
-                    <div class="hero-image-overlay"></div>
+                <div class="float-card float-card--stack">
+                    <span class="tech-chip">Laravel</span>
+                    <span class="tech-chip">Python</span>
+                    <span class="tech-chip">LangGraph</span>
                 </div>
-                <div class="hero-image-box secondary">
-                    <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?w=600&q=100&auto=format"
-                        alt="Ideas becoming reality">
+
+                <!-- Main dashboard illustration -->
+                <div class="hero-dashboard">
+                    <div class="dash-chrome">
+                        <span class="dash-dot"></span>
+                        <span class="dash-dot"></span>
+                        <span class="dash-dot"></span>
+                        <span class="dash-title">WonderTech Console</span>
+                        <span class="dash-badge">Sample Preview</span>
+                    </div>
+
+                    <div class="dash-body">
+                        <div class="dash-stats">
+                            <div class="dash-stat">
+                                <span class="dash-stat-label">Workflows</span>
+                                <span class="dash-stat-value">Auto</span>
+                                <span class="dash-stat-meta">n8n · APIs</span>
+                            </div>
+                            <div class="dash-stat">
+                                <span class="dash-stat-label">AI Agents</span>
+                                <span class="dash-stat-value">RAG</span>
+                                <span class="dash-stat-meta">Grounded</span>
+                            </div>
+                            <div class="dash-stat">
+                                <span class="dash-stat-label">Delivery</span>
+                                <span class="dash-stat-value">Direct</span>
+                                <span class="dash-stat-meta">Founder-led</span>
+                            </div>
+                        </div>
+
+                        <div class="dash-chart" role="img" aria-label="Decorative analytics chart">
+                            <svg viewBox="0 0 280 90" preserveAspectRatio="none">
+                                <defs>
+                                    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="rgba(56,189,248,0.35)"/>
+                                        <stop offset="100%" stop-color="rgba(56,189,248,0)"/>
+                                    </linearGradient>
+                                </defs>
+                                <path class="chart-area" d="M0,70 C40,65 60,40 90,48 C120,56 140,20 170,28 C200,36 230,12 280,18 L280,90 L0,90 Z" fill="url(#chartFill)"/>
+                                <path class="chart-line" d="M0,70 C40,65 60,40 90,48 C120,56 140,20 170,28 C200,36 230,12 280,18" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+
+                        <div class="dash-lower">
+                            <div class="dash-ai">
+                                <div class="dash-ai-header">
+                                    <i class="fas fa-robot"></i>
+                                    <span>AI Assistant</span>
+                                </div>
+                                <div class="dash-ai-msg">
+                                    I’ve drafted a workflow for enquiry routing and inventory sync. Ready to review?
+                                </div>
+                                <div class="dash-ai-reply">Looks good — deploy to staging.</div>
+                            </div>
+
+                            <div class="dash-workflow">
+                                <div class="wf-node">
+                                    <span class="wf-icon"><i class="fas fa-inbox"></i></span>
+                                    <span>Ingest</span>
+                                </div>
+                                <span class="wf-line"></span>
+                                <div class="wf-node wf-node--active">
+                                    <span class="wf-icon"><i class="fas fa-brain"></i></span>
+                                    <span>Reason</span>
+                                </div>
+                                <span class="wf-line"></span>
+                                <div class="wf-node">
+                                    <span class="wf-icon"><i class="fas fa-bolt"></i></span>
+                                    <span>Act</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- Decorative nodes -->
+                <svg class="hero-connectors" viewBox="0 0 420 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="40" cy="120" r="3" fill="#38BDF8" opacity="0.7"/>
+                    <circle cx="380" cy="80" r="3" fill="#8B5CF6" opacity="0.7"/>
+                    <circle cx="360" cy="400" r="3" fill="#2563EB" opacity="0.7"/>
+                    <path d="M40 120 C120 140, 180 60, 260 90" stroke="rgba(56,189,248,0.25)" stroke-width="1"/>
+                    <path d="M380 80 C340 160, 300 220, 280 260" stroke="rgba(139,92,246,0.2)" stroke-width="1"/>
+                </svg>
             </div>
         </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <span>Scroll Down</span>
-        </div>
+
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+            <div class="mouse"><div class="wheel"></div></div>
+            <span>Scroll</span>
+        </a>
     </section>
 
-    <!-- About Section - Story of the Fox -->
-    <section class="about" id="about">
+    <!-- About Section -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+        <div class="about-ambient" aria-hidden="true"></div>
         <div class="container">
-            <div class="section-header">
-                <span class="section-tag">About Us</span>
-                <h2 class="section-title">
-                    <span class="title-line">Story of</span>
-                    <span class="title-line highlight">the Fox</span>
-                </h2>
-            </div>
-            <div class="about-content">
+            <div class="about-intro">
                 <div class="about-text">
+                    <span class="section-tag" data-animate>About WonderTech</span>
+                    <h2 id="about-heading" class="section-title about-heading" data-animate>
+                        Engineering Possibilities.<br>
+                        <span class="title-accent">Building What Matters.</span>
+                    </h2>
                     <p class="lead-text" data-animate>
-                        We are a full-service creative agency that brings brands to life through
-                        <span class="text-highlight">strategic thinking</span> and
-                        <span class="text-highlight">creative excellence</span>.
+                        Technology should do more than look impressive. It should solve real problems, simplify complex processes and create opportunities for growth.
                     </p>
-                    <p data-animate>
-                        Founded in 2012 in Mumbai, FoxyMoron has grown from a scrappy startup to one of India's
-                        most awarded independent creative agencies. We've partnered with Fortune 500 companies,
-                        disruptive startups, and everything in between. Our team of 200+ creative minds spans
-                        strategists, designers, developers, filmmakers, and data scientists who collaborate
-                        to create campaigns that don't just look good—they deliver results.
+                    <p class="about-body" data-animate>
+                        At WonderTech Solutions, we bring software engineering, artificial intelligence and digital innovation together to build practical solutions for modern businesses. From website and web application development to custom software development, mobile app development, AI chatbot development and business automation, we turn ideas into working technology.
                     </p>
-                    <div class="stats-grid" data-animate>
-                        <div class="stat-item">
-                            <span class="stat-number" data-count="500">0</span>
-                            <span class="stat-label">Campaigns Delivered</span>
+                    <p class="about-positioning" data-animate>
+                        One dedicated technology partner. Direct engineering execution without agency bloat.
+                    </p>
+                    <div class="founder-callout" data-animate>
+                        <div class="founder-callout-icon" aria-hidden="true">
+                            <i class="fas fa-user-check"></i>
                         </div>
-                        <div class="stat-item">
-                            <span class="stat-number" data-count="120">0</span>
-                            <span class="stat-label">Happy Clients</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number" data-count="85">0</span>
-                            <span class="stat-label">Awards Won</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number" data-count="12">0</span>
-                            <span class="stat-label">Years Experience</span>
+                        <div class="founder-callout-copy">
+                            <strong>Founder-Led Studio</strong>
+                            <p>You work directly with the engineer designing and building your product—faster decisions, clear communication, and personal accountability from kickoff to launch.</p>
                         </div>
                     </div>
                 </div>
-                <div class="about-image">
-                    <div class="image-wrapper" data-animate>
-                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=100&auto=format"
-                            alt="Creative team at work" class="about-img">
-                        <div class="image-decoration"></div>
+
+                <div class="about-visual" data-animate aria-hidden="true">
+                    <div class="about-visual-glow about-visual-glow--blue"></div>
+                    <div class="about-visual-glow about-visual-glow--violet"></div>
+
+                    <div class="tech-constellation">
+                        <svg class="constellation-lines" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="210" cy="210" r="78" stroke="rgba(56,189,248,0.18)" stroke-width="1"/>
+                            <circle cx="210" cy="210" r="118" stroke="rgba(37,99,235,0.12)" stroke-width="1" stroke-dasharray="4 6"/>
+                            <circle cx="210" cy="210" r="158" stroke="rgba(139,92,246,0.1)" stroke-width="1"/>
+                            <path d="M210 132 L210 88" stroke="rgba(56,189,248,0.35)" stroke-width="1.5"/>
+                            <path d="M288 210 L332 210" stroke="rgba(37,99,235,0.35)" stroke-width="1.5"/>
+                            <path d="M210 288 L210 332" stroke="rgba(139,92,246,0.35)" stroke-width="1.5"/>
+                            <path d="M132 210 L88 210" stroke="rgba(56,189,248,0.3)" stroke-width="1.5"/>
+                            <path d="M265 155 L300 120" stroke="rgba(56,189,248,0.22)" stroke-width="1"/>
+                            <path d="M265 265 L300 300" stroke="rgba(139,92,246,0.22)" stroke-width="1"/>
+                            <path d="M155 265 L120 300" stroke="rgba(37,99,235,0.22)" stroke-width="1"/>
+                            <path d="M155 155 L120 120" stroke="rgba(56,189,248,0.22)" stroke-width="1"/>
+                        </svg>
+
+                        <div class="constellation-core">
+                            <span class="core-mark">WT</span>
+                            <span class="core-label">WonderTech</span>
+                        </div>
+
+                        <div class="constellation-node constellation-node--software">
+                            <i class="fas fa-code"></i>
+                            <span>Software</span>
+                        </div>
+                        <div class="constellation-node constellation-node--ai">
+                            <i class="fas fa-brain"></i>
+                            <span>AI</span>
+                        </div>
+                        <div class="constellation-node constellation-node--auto">
+                            <i class="fas fa-gears"></i>
+                            <span>Automation</span>
+                        </div>
+                        <div class="constellation-node constellation-node--data">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Data</span>
+                        </div>
+
+                        <div class="constellation-panel constellation-panel--top">
+                            <span class="panel-dot"></span>
+                            <span>API · Systems · Apps</span>
+                        </div>
+                        <div class="constellation-panel constellation-panel--bottom">
+                            <span class="panel-dot panel-dot--cyan"></span>
+                            <span>Agents · Insights · Workflows</span>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-        <div class="parallax-bg">
-            <div class="parallax-shape shape-circle"></div>
-            <div class="parallax-shape shape-square"></div>
+
+            <div class="capability-grid">
+                <article class="capability-item" data-animate>
+                    <div class="capability-icon" aria-hidden="true">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="capability-title">Software Engineering</h3>
+                    <p class="capability-desc">Website development, web application development, mobile app development, APIs and custom software development.</p>
+                </article>
+                <article class="capability-item" data-animate>
+                    <div class="capability-icon" aria-hidden="true">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="capability-title">Artificial Intelligence</h3>
+                    <p class="capability-desc">AI integration, AI chatbot development, retrieval-augmented generation, and AI agents and automation.</p>
+                </article>
+                <article class="capability-item" data-animate>
+                    <div class="capability-icon" aria-hidden="true">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h3 class="capability-title">Business Automation</h3>
+                    <p class="capability-desc">Business process automation, system integrations, intelligent workflows and operational efficiency.</p>
+                </article>
+                <article class="capability-item" data-animate>
+                    <div class="capability-icon" aria-hidden="true">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="capability-title">Data Intelligence</h3>
+                    <p class="capability-desc">Data analytics and Power BI dashboards, business intelligence, reporting and interactive insights.</p>
+                </article>
+            </div>
         </div>
     </section>
 
-    <!-- Clients Section -->
-    <section class="clients">
+    <!-- Technology Capabilities Strip -->
+    <section class="tech-strip" aria-label="Technologies we work with">
         <div class="container">
-            <div class="clients-header">
-                <span class="section-tag">Trusted By</span>
-                <p>Leading brands across industries</p>
+            <div class="tech-strip-header">
+                <span class="section-tag">Capabilities Stack</span>
+                <p>Technologies we use to design, build and integrate solutions</p>
             </div>
-            <div class="clients-logos">
-                <div class="client-logo">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google">
-                </div>
-                <div class="client-logo">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
-                </div>
-                <div class="client-logo">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple">
-                </div>
-                <div class="client-logo">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
-                </div>
-                <div class="client-logo">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix">
-                </div>
-                <div class="client-logo">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Tesla_logo.png" alt="Tesla">
-                </div>
+        </div>
+        <div class="tech-marquee" data-animate>
+            <div class="tech-marquee-track">
+                <ul class="tech-labels">
+                    <li>PHP</li>
+                    <li>Laravel</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>FastAPI</li>
+                    <li>React Native</li>
+                    <li>Next.js</li>
+                    <li>LangChain</li>
+                    <li>LangGraph</li>
+                    <li>MySQL</li>
+                    <li>PostgreSQL</li>
+                    <li>Power BI</li>
+                </ul>
+                <ul class="tech-labels" aria-hidden="true">
+                    <li>PHP</li>
+                    <li>Laravel</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>FastAPI</li>
+                    <li>React Native</li>
+                    <li>Next.js</li>
+                    <li>LangChain</li>
+                    <li>LangGraph</li>
+                    <li>MySQL</li>
+                    <li>PostgreSQL</li>
+                    <li>Power BI</li>
+                </ul>
             </div>
         </div>
     </section>
 
     <!-- Services Section -->
-    <section class="services" id="services">
+    <section class="services" id="services" aria-labelledby="services-heading">
+        <div class="services-ambient" aria-hidden="true"></div>
         <div class="container">
-            <div class="section-header center">
+            <div class="services-intro" data-animate>
                 <span class="section-tag">What We Do</span>
-                <h2 class="section-title">
-                    <span class="title-line">Our</span>
-                    <span class="title-line highlight">Services</span>
+                <h2 id="services-heading" class="section-title services-heading">
+                    Technology Solutions Built Around Your Ambition.
                 </h2>
+                <p class="services-lead">
+                    From custom software development and AI chatbot development to business process automation and Power BI dashboards, we help businesses turn complex challenges into practical digital solutions.
+                </p>
             </div>
-            <div class="services-grid">
-                <div class="service-card" data-animate>
-                    <div class="service-image">
-                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&q=100&auto=format" loading="lazy"
-                            alt="Brand Strategy">
-                    </div>
-                    <div class="service-icon">
-                        <i class="fas fa-paint-brush"></i>
-                    </div>
-                    <h3 class="service-title">Brand Strategy</h3>
-                    <p class="service-desc">We craft brand identities that stand out. From positioning to visual
-                        systems, we build brands that connect emotionally and drive business growth.</p>
-                    <a href="#" class="service-link">
-                        <span>Learn More</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="service-card" data-animate>
-                    <div class="service-image">
-                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=100&auto=format" loading="lazy"
-                            alt="Digital Marketing">
-                    </div>
-                    <div class="service-icon">
-                        <i class="fas fa-bullhorn"></i>
-                    </div>
-                    <h3 class="service-title">Digital Marketing</h3>
-                    <p class="service-desc">Performance-driven campaigns across Google, Meta, LinkedIn & programmatic.
-                        We optimize for ROI with data-backed strategies that scale.</p>
-                    <a href="#" class="service-link">
-                        <span>Learn More</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="service-card" data-animate>
-                    <div class="service-image">
-                        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800&q=100&auto=format" loading="lazy"
-                            alt="Content Creation">
-                    </div>
-                    <div class="service-icon">
-                        <i class="fas fa-film"></i>
-                    </div>
-                    <h3 class="service-title">Content & Video</h3>
-                    <p class="service-desc">From viral reels to cinematic brand films, our in-house production team
-                        creates thumb-stopping content that drives engagement and shares.</p>
-                    <a href="#" class="service-link">
-                        <span>Learn More</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="service-card" data-animate>
-                    <div class="service-image">
-                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&q=100&auto=format"
-                            alt="Web Development">
-                    </div>
-                    <div class="service-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3 class="service-title">Web & App Development</h3>
-                    <p class="service-desc">Custom websites, web apps, and mobile applications built with modern tech
-                        stacks. We focus on performance, accessibility, and conversion.</p>
-                    <a href="#" class="service-link">
-                        <span>Learn More</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="service-card" data-animate>
-                    <div class="service-image">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=100&auto=format"
-                            alt="Analytics">
-                    </div>
-                    <div class="service-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3 class="service-title">Analytics & Insights</h3>
-                    <p class="service-desc">Data doesn't lie. We set up robust tracking, build custom dashboards, and
-                        extract actionable insights to continuously improve performance.</p>
-                    <a href="#" class="service-link">
-                        <span>Learn More</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-                <div class="service-card" data-animate>
-                    <div class="service-image">
-                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=100&auto=format"
-                            alt="Social Media">
-                    </div>
-                    <div class="service-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3 class="service-title">Social Media Management</h3>
-                    <p class="service-desc">Community building, influencer partnerships, and always-on social
-                        strategies. We grow engaged audiences that become brand advocates.</p>
-                    <a href="#" class="service-link">
-                        <span>Learn More</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Work/Portfolio Section -->
-    <section class="work" id="work">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Portfolio</span>
-                <h2 class="section-title">
-                    <span class="title-line">Latest</span>
-                    <span class="title-line highlight">Campaigns</span>
-                </h2>
+            <div class="services-divisions">
+                <!-- 01 Software Engineering -->
+                <article class="service-division service-division--software service-division--featured" data-animate>
+                    <div class="division-meta">
+                        <div class="division-identity">
+                            <span class="division-number">01</span>
+                            <span class="division-icon" aria-hidden="true"><i class="fas fa-laptop-code"></i></span>
+                        </div>
+                        <h3 class="division-title">Software Engineering</h3>
+                        <p class="division-desc">
+                            We design and build reliable digital products and custom software that help businesses operate, serve customers and scale.
+                        </p>
+                        <ul class="division-tech" aria-label="Related technologies">
+                            <li>PHP</li>
+                            <li>Laravel</li>
+                            <li>JavaScript</li>
+                            <li>Next.js</li>
+                            <li>React Native</li>
+                            <li>FastAPI</li>
+                        </ul>
+                        <a href="#contact" class="division-link">
+                            Discuss This Solution
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <div class="division-offerings">
+                        <h4 class="offerings-label">What we build</h4>
+                        <ul class="offerings-list">
+                            <li>Website Development in Ghana</li>
+                            <li>Web Application Development</li>
+                            <li>Mobile App Development</li>
+                            <li>Custom Software Development</li>
+                            <li>API Development &amp; Integration</li>
+                        </ul>
+                        <div class="division-deco" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 02 Artificial Intelligence -->
+                <article class="service-division service-division--ai" data-animate>
+                    <div class="division-identity">
+                        <span class="division-number">02</span>
+                        <span class="division-icon" aria-hidden="true"><i class="fas fa-brain"></i></span>
+                    </div>
+                    <h3 class="division-title">Artificial Intelligence</h3>
+                    <p class="division-desc">
+                        We integrate intelligent AI capabilities into products and business operations to create smarter digital experiences.
+                    </p>
+                    <ul class="offerings-list">
+                        <li>AI Integration</li>
+                        <li>AI Chatbot Development</li>
+                        <li>Retrieval-Augmented Generation (RAG)</li>
+                        <li>AI Agents and Automation</li>
+                        <li>AI-Powered Applications</li>
+                    </ul>
+                    <ul class="division-tech" aria-label="Related technologies">
+                        <li>Python</li>
+                        <li>LangChain</li>
+                        <li>LangGraph</li>
+                        <li>FastAPI</li>
+                        <li>LLMs</li>
+                    </ul>
+                    <a href="#contact" class="division-link">
+                        Discuss AI Solutions
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <!-- 03 Business Automation -->
+                <article class="service-division service-division--automation" data-animate>
+                    <div class="division-identity">
+                        <span class="division-number">03</span>
+                        <span class="division-icon" aria-hidden="true"><i class="fas fa-diagram-project"></i></span>
+                    </div>
+                    <h3 class="division-title">Business Automation</h3>
+                    <p class="division-desc">
+                        We help organisations reduce repetitive work, connect their systems and improve operational efficiency through intelligent automation.
+                    </p>
+                    <ul class="offerings-list">
+                        <li>Business Process Automation</li>
+                        <li>System Integration</li>
+                        <li>Automated Customer Enquiry Handling</li>
+                        <li>Automated Reporting &amp; Notifications</li>
+                        <li>AI-Assisted Business Processes</li>
+                    </ul>
+                    <p class="division-note">
+                        Includes conventional process automation and optional AI-assisted workflows — applied only where they add clear value.
+                    </p>
+                    <a href="#contact" class="division-link">
+                        Discuss This Solution
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <!-- 04 Data Intelligence -->
+                <article class="service-division service-division--data service-division--wide" data-animate>
+                    <div class="division-meta">
+                        <div class="division-identity">
+                            <span class="division-number">04</span>
+                            <span class="division-icon" aria-hidden="true"><i class="fas fa-chart-pie"></i></span>
+                        </div>
+                        <h3 class="division-title">Data Intelligence</h3>
+                        <p class="division-desc">
+                            We transform business data into meaningful insights that support better decisions and improved performance.
+                        </p>
+                        <ul class="division-tech" aria-label="Related technologies">
+                            <li>Python</li>
+                            <li>SQL</li>
+                            <li>Power BI</li>
+                        </ul>
+                        <a href="#contact" class="division-link">
+                            Discuss Data Solutions
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <div class="division-offerings">
+                        <h4 class="offerings-label">Insight capabilities</h4>
+                        <ul class="offerings-list">
+                            <li>Data Cleaning &amp; Preparation</li>
+                            <li>Data Analytics</li>
+                            <li>Power BI Dashboards</li>
+                            <li>Business Intelligence</li>
+                            <li>Automated Reporting</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
-            <div class="work-grid">
-                <div class="work-item large" data-animate>
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=1600&q=100&auto=format"
-                            alt="Spotify Campaign">
-                    </div>
-                    <div class="work-overlay">
-                        <div class="work-content">
-                            <span class="work-category">Integrated Campaign</span>
-                            <h3 class="work-title">Spotify Wrapped 2024</h3>
-                            <p class="work-desc">A multi-platform campaign celebrating music lovers across India with
-                                personalized OOH, social, and experiential activations.</p>
-                            <a href="#" class="work-link">View Case Study <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
+
+            <div class="services-cta" data-animate>
+                <div class="services-cta-copy">
+                    <h3>Have a unique challenge? Let's engineer the solution.</h3>
+                    <p>Tell us what you want to build, improve or automate. We'll explore the right technology approach with you.</p>
                 </div>
-                <div class="work-item" data-animate>
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=100&auto=format"
-                            alt="E-commerce redesign">
-                    </div>
-                    <div class="work-overlay">
-                        <div class="work-content">
-                            <span class="work-category">UX/UI Design</span>
-                            <h3 class="work-title">Myntra App Redesign</h3>
-                            <p class="work-desc">Increased conversion by 34%</p>
-                            <a href="#" class="work-link">View Case Study <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="work-item" data-animate>
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=800&q=100&auto=format"
-                            alt="Video production">
-                    </div>
-                    <div class="work-overlay">
-                        <div class="work-content">
-                            <span class="work-category">Brand Film</span>
-                            <h3 class="work-title">Tata Motors - #DrivingDreams</h3>
-                            <p class="work-desc">50M+ views on YouTube</p>
-                            <a href="#" class="work-link">View Case Study <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="work-item" data-animate>
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=100&auto=format"
-                            alt="Social campaign">
-                    </div>
-                    <div class="work-overlay">
-                        <div class="work-content">
-                            <span class="work-category">Social Campaign</span>
-                            <h3 class="work-title">Swiggy #VoiceOfHunger</h3>
-                            <p class="work-desc">2M+ UGC submissions</p>
-                            <a href="#" class="work-link">View Case Study <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="work-item" data-animate>
-                    <div class="work-image">
-                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&q=100&auto=format"
-                            alt="Rebranding">
-                    </div>
-                    <div class="work-overlay">
-                        <div class="work-content">
-                            <span class="work-category">Rebranding</span>
-                            <h3 class="work-title">PhonePe Brand Evolution</h3>
-                            <p class="work-desc">Complete visual identity overhaul</p>
-                            <a href="#" class="work-link">View Case Study <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="work-cta">
-                <a href="#" class="cta-button secondary">
-                    <span class="btn-text">View All Work</span>
-                    <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+                <a href="#contact" class="cta-button">
+                    <span class="btn-text">Discuss Your Project</span>
+                    <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- Team Section -->
-    <section class="team">
+    <!-- Problems We Solve / Solutions -->
+    <section class="solutions" id="solutions" aria-labelledby="solutions-heading">
+        <div class="solutions-ambient" aria-hidden="true"></div>
         <div class="container">
-            <div class="section-header center">
-                <span class="section-tag">Leadership</span>
-                <h2 class="section-title">
-                    <span class="title-line">Meet the</span>
-                    <span class="title-line highlight">Pack</span>
+            <div class="solutions-intro" data-animate>
+                <span class="section-tag">Real Problems. Engineered Solutions.</span>
+                <h2 id="solutions-heading" class="section-title solutions-heading">
+                    Your Business Challenges Deserve More Than Temporary Fixes.
                 </h2>
+                <p class="solutions-lead">
+                    Every business encounters problems that slow down growth, waste valuable time or make everyday operations unnecessarily complicated. We use software engineering, AI and automation to build practical solutions that address the underlying problems.
+                </p>
             </div>
-            <div class="team-grid">
-                <div class="team-member" data-animate>
-                    <div class="member-image">
-                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=100&auto=format"
-                            alt="Suveer Bajaj">
+
+            <div class="solutions-list">
+                <article class="solution-row" data-animate tabindex="0">
+                    <div class="solution-index" aria-hidden="true">01</div>
+                    <div class="solution-body">
+                        <h3 class="solution-title">Too Much Manual Work</h3>
+                        <div class="solution-split">
+                            <div class="solution-challenge">
+                                <span class="solution-label solution-label--challenge">
+                                    <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+                                    Challenge
+                                </span>
+                                <p>Repetitive tasks, spreadsheets, duplicate data entry and manual processes consume time that could be spent growing the business.</p>
+                            </div>
+                            <div class="solution-bridge" aria-hidden="true">
+                                <span class="bridge-line"></span>
+                                <span class="bridge-node"><i class="fas fa-gears"></i></span>
+                                <span class="bridge-line"></span>
+                            </div>
+                            <div class="solution-answer">
+                                <span class="solution-label solution-label--answer">
+                                    <i class="fas fa-check" aria-hidden="true"></i>
+                                    Engineered solution
+                                </span>
+                                <p>We develop workflow automation, custom business applications and system integrations to simplify repetitive operations.</p>
+                            </div>
+                        </div>
+                        <ul class="solution-tags" aria-label="Relevant services">
+                            <li>Business Automation</li>
+                            <li>Custom Software</li>
+                            <li>System Integration</li>
+                        </ul>
                     </div>
-                    <div class="member-info">
-                        <h4 class="member-name">Suveer Bajaj</h4>
-                        <span class="member-role">Co-Founder & CEO</span>
-                        <div class="member-social">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
+                </article>
+
+                <article class="solution-row" data-animate tabindex="0">
+                    <div class="solution-index" aria-hidden="true">02</div>
+                    <div class="solution-body">
+                        <h3 class="solution-title">Disconnected Business Systems</h3>
+                        <div class="solution-split">
+                            <div class="solution-challenge">
+                                <span class="solution-label solution-label--challenge">
+                                    <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+                                    Challenge
+                                </span>
+                                <p>Important business information is scattered across different applications, spreadsheets and databases that do not communicate properly.</p>
+                            </div>
+                            <div class="solution-bridge" aria-hidden="true">
+                                <span class="bridge-line"></span>
+                                <span class="bridge-node"><i class="fas fa-plug"></i></span>
+                                <span class="bridge-line"></span>
+                            </div>
+                            <div class="solution-answer">
+                                <span class="solution-label solution-label--answer">
+                                    <i class="fas fa-check" aria-hidden="true"></i>
+                                    Engineered solution
+                                </span>
+                                <p>We build APIs, integrations and connected software systems that help information move between business tools.</p>
+                            </div>
+                        </div>
+                        <ul class="solution-tags" aria-label="Relevant services">
+                            <li>API Development</li>
+                            <li>Web Applications</li>
+                            <li>Custom Software</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="solution-row" data-animate tabindex="0">
+                    <div class="solution-index" aria-hidden="true">03</div>
+                    <div class="solution-body">
+                        <h3 class="solution-title">Slow Customer Support and Enquiries</h3>
+                        <div class="solution-split">
+                            <div class="solution-challenge">
+                                <span class="solution-label solution-label--challenge">
+                                    <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+                                    Challenge
+                                </span>
+                                <p>Customers may wait too long for responses, while staff repeatedly answer the same questions.</p>
+                            </div>
+                            <div class="solution-bridge" aria-hidden="true">
+                                <span class="bridge-line"></span>
+                                <span class="bridge-node"><i class="fas fa-comments"></i></span>
+                                <span class="bridge-line"></span>
+                            </div>
+                            <div class="solution-answer">
+                                <span class="solution-label solution-label--answer">
+                                    <i class="fas fa-check" aria-hidden="true"></i>
+                                    Engineered solution
+                                </span>
+                                <p>We can develop AI-powered chatbots, knowledge assistants and automated enquiry workflows to support customer communication.</p>
+                            </div>
+                        </div>
+                        <ul class="solution-tags" aria-label="Relevant services">
+                            <li>AI Chatbots</li>
+                            <li>RAG Systems</li>
+                            <li>Business Automation</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="solution-row" data-animate tabindex="0">
+                    <div class="solution-index" aria-hidden="true">04</div>
+                    <div class="solution-body">
+                        <h3 class="solution-title">Poor Business Visibility</h3>
+                        <div class="solution-split">
+                            <div class="solution-challenge">
+                                <span class="solution-label solution-label--challenge">
+                                    <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+                                    Challenge
+                                </span>
+                                <p>Business owners and managers struggle to understand sales, performance, customer activity and operational trends because their data is difficult to interpret.</p>
+                            </div>
+                            <div class="solution-bridge" aria-hidden="true">
+                                <span class="bridge-line"></span>
+                                <span class="bridge-node"><i class="fas fa-chart-column"></i></span>
+                                <span class="bridge-line"></span>
+                            </div>
+                            <div class="solution-answer">
+                                <span class="solution-label solution-label--answer">
+                                    <i class="fas fa-check" aria-hidden="true"></i>
+                                    Engineered solution
+                                </span>
+                                <p>We transform business data into useful reports, interactive dashboards and actionable insights.</p>
+                            </div>
+                        </div>
+                        <ul class="solution-tags" aria-label="Relevant services">
+                            <li>Data Analytics</li>
+                            <li>Power BI Dashboards</li>
+                            <li>Automated Reporting</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="solution-row" data-animate tabindex="0">
+                    <div class="solution-index" aria-hidden="true">05</div>
+                    <div class="solution-body">
+                        <h3 class="solution-title">An Outdated Digital Presence</h3>
+                        <div class="solution-split">
+                            <div class="solution-challenge">
+                                <span class="solution-label solution-label--challenge">
+                                    <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+                                    Challenge
+                                </span>
+                                <p>An outdated website or lack of a useful digital platform can make it difficult for customers to discover, understand or interact with a business.</p>
+                            </div>
+                            <div class="solution-bridge" aria-hidden="true">
+                                <span class="bridge-line"></span>
+                                <span class="bridge-node"><i class="fas fa-desktop"></i></span>
+                                <span class="bridge-line"></span>
+                            </div>
+                            <div class="solution-answer">
+                                <span class="solution-label solution-label--answer">
+                                    <i class="fas fa-check" aria-hidden="true"></i>
+                                    Engineered solution
+                                </span>
+                                <p>We design and develop modern websites, web applications and mobile app experiences that serve real business needs — including website development for organisations in Ghana and beyond.</p>
+                            </div>
+                        </div>
+                        <ul class="solution-tags" aria-label="Relevant services">
+                            <li>Website Development</li>
+                            <li>Web Applications</li>
+                            <li>Mobile Applications</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="solution-row" data-animate tabindex="0">
+                    <div class="solution-index" aria-hidden="true">06</div>
+                    <div class="solution-body">
+                        <h3 class="solution-title">Software That Doesn't Fit Your Business</h3>
+                        <div class="solution-split">
+                            <div class="solution-challenge">
+                                <span class="solution-label solution-label--challenge">
+                                    <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+                                    Challenge
+                                </span>
+                                <p>Generic software may not support the specific workflows, rules or requirements of an organisation.</p>
+                            </div>
+                            <div class="solution-bridge" aria-hidden="true">
+                                <span class="bridge-line"></span>
+                                <span class="bridge-node"><i class="fas fa-puzzle-piece"></i></span>
+                                <span class="bridge-line"></span>
+                            </div>
+                            <div class="solution-answer">
+                                <span class="solution-label solution-label--answer">
+                                    <i class="fas fa-check" aria-hidden="true"></i>
+                                    Engineered solution
+                                </span>
+                                <p>We engineer custom software applications around the organisation's actual requirements.</p>
+                            </div>
+                        </div>
+                        <ul class="solution-tags" aria-label="Relevant services">
+                            <li>Custom Business Software</li>
+                            <li>Web Applications</li>
+                            <li>API Development</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+
+            <div class="solutions-cta" data-animate>
+                <div class="solutions-cta-copy">
+                    <h3>Recognise a challenge your business is facing?</h3>
+                    <p>Let's explore how the right technology can help you solve it.</p>
+                </div>
+                <a href="#contact" class="cta-button">
+                    <span class="btn-text">Let's Talk About It</span>
+                    <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work / Selected Projects -->
+    <section class="work" id="work" aria-labelledby="work-heading">
+        <div class="work-ambient" aria-hidden="true"></div>
+        <div class="container">
+            <div class="work-intro" data-animate>
+                <span class="section-tag">Selected Projects</span>
+                <h2 id="work-heading" class="section-title work-heading">Ideas Into Digital Experiences.</h2>
+                <p class="work-lead">
+                    From business websites to intelligent digital platforms, explore some of the solutions we've designed, developed and continue to improve.
+                </p>
+            </div>
+
+            <div class="project-showcase">
+                <!-- Project 01 — FreeCoat Ghana -->
+                <article class="project-card project-card--featured" data-animate>
+                    <div class="project-copy">
+                        <div class="project-meta">
+                            <span class="project-number">01</span>
+                            <span class="project-badge project-badge--client">Real client project</span>
+                        </div>
+                        <p class="project-category">Business Website · AI Integration</p>
+                        <h3 class="project-title">FreeCoat Ghana</h3>
+                        <p class="project-desc">
+                            A digital business platform developed to strengthen the company's online presence, make its services easier to discover and provide visitors with a more interactive experience.
+                        </p>
+                        <div class="project-worked">
+                            <h4>What we worked on</h4>
+                            <ul>
+                                <li>Business website design and development</li>
+                                <li>AI-powered chatbot using retrieval-augmented generation (RAG)</li>
+                                <li>Search engine optimisation improvements</li>
+                            </ul>
+                        </div>
+                        <a href="https://freecoatghana.com/" class="cta-button project-cta" target="_blank" rel="noopener noreferrer">
+                            <span class="btn-text">Visit Live Website</span>
+                            <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-up-right-from-square"></i></span>
+                        </a>
+                    </div>
+                    <div class="project-visual" aria-hidden="true">
+                        <div class="browser-frame browser-frame--freecoat">
+                            <div class="browser-chrome">
+                                <span></span><span></span><span></span>
+                                <div class="browser-url">freecoatghana.com</div>
+                            </div>
+                            <div class="browser-screen">
+                                <div class="mock-nav mock-nav--labeled">
+                                    <span class="mock-brand-pill">FreeCoat Ghana</span>
+                                    <span class="mock-nav-dots"><i></i><i></i><i></i></span>
+                                </div>
+                                <div class="mock-hero-block mock-hero-block--rich">
+                                    <span class="mock-tag">Surface Protection &amp; Coatings</span>
+                                    <div class="mock-heading">Modern Business Platform &amp; SEO</div>
+                                    <div class="mock-sub">Service discovery + grounded RAG support</div>
+                                    <div class="mock-btn-label">Request a Quote →</div>
+                                </div>
+                                <div class="mock-chat">
+                                    <div class="mock-chat-header">
+                                        <i class="fas fa-robot"></i>
+                                        <span>RAG AI Assistant</span>
+                                    </div>
+                                    <div class="mock-bubble">What coating services does FreeCoat offer?</div>
+                                    <div class="mock-bubble mock-bubble--reply">Here’s an overview of our protective coatings and how to book an inspection.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 02 — DigiTour Ghana -->
+                <article class="project-card project-card--digitour" data-animate>
+                    <div class="project-visual" aria-hidden="true">
+                        <div class="browser-frame browser-frame--digitour">
+                            <div class="browser-chrome">
+                                <span></span><span></span><span></span>
+                                <div class="browser-url">digitourgh.netlify.app</div>
+                            </div>
+                            <div class="browser-screen browser-screen--map">
+                                <div class="mock-map-grid">
+                                    <span></span><span></span><span></span>
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="mock-pin mock-pin--1"></div>
+                                <div class="mock-pin mock-pin--2"></div>
+                                <div class="mock-pin mock-pin--3"></div>
+                                <div class="mock-card-overlay mock-card-overlay--rich">
+                                    <span class="mock-tag">Explore Ghana</span>
+                                    <div class="mock-overlay-title">Cape Coast &amp; Kakum Guide</div>
+                                    <div class="mock-overlay-sub">Curated destinations · Responsive UI</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-copy">
+                        <div class="project-meta">
+                            <span class="project-number">02</span>
+                            <span class="project-badge project-badge--independent">Independent project</span>
+                        </div>
+                        <p class="project-category">Tourism · Digital Platform</p>
+                        <h3 class="project-title">DigiTour Ghana</h3>
+                        <p class="project-desc">
+                            A tourism discovery platform designed to help people explore destinations across Ghana and discover useful information about places to visit.
+                        </p>
+                        <div class="project-worked">
+                            <h4>What we worked on</h4>
+                            <ul>
+                                <li>Tourism discovery interface</li>
+                                <li>Destination-focused content organisation</li>
+                                <li>Responsive frontend experience</li>
+                            </ul>
+                        </div>
+                        <a href="https://digitourgh.netlify.app/" class="cta-button secondary project-cta" target="_blank" rel="noopener noreferrer">
+                            <span class="btn-text">Explore Platform</span>
+                            <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-up-right-from-square"></i></span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 03 — Experimental -->
+                <article class="project-card project-card--lab" data-animate>
+                    <div class="project-copy">
+                        <div class="project-meta">
+                            <span class="project-number">03</span>
+                            <span class="project-badge project-badge--lab">Experimental technology</span>
+                        </div>
+                        <p class="project-category">AI · Software Engineering</p>
+                        <h3 class="project-title">Exploring What's Possible.</h3>
+                        <p class="project-desc">
+                            A space for showcasing experimental interfaces, software prototypes and emerging technology concepts developed through research and hands-on engineering.
+                        </p>
+                        <p class="project-note">
+                            This is not a live client product. It represents ongoing exploration that may later become a published case study or demo.
+                        </p>
+                        <a href="#services" class="cta-button secondary project-cta">
+                            <span class="btn-text">Explore Our Capabilities</span>
+                            <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                    <div class="project-visual" aria-hidden="true">
+                        <div class="lab-frame">
+                            <div class="lab-grid"></div>
+                            <div class="lab-node lab-node--a"></div>
+                            <div class="lab-node lab-node--b"></div>
+                            <div class="lab-node lab-node--c"></div>
+                            <div class="lab-panel">
+                                <span class="lab-panel-label">Prototype</span>
+                                <div class="mock-line mock-line--md"></div>
+                                <div class="mock-line mock-line--sm"></div>
+                                <div class="lab-bars">
+                                    <span></span><span></span><span></span><span></span>
+                                </div>
+                            </div>
+                            <div class="lab-chip">RAG</div>
+                            <div class="lab-chip lab-chip--alt">Agents</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="work-cta-banner" data-animate>
+                <div class="work-cta-copy">
+                    <h3>Have an idea worth building?</h3>
+                    <p>Whether you need a website, a custom application or an intelligent AI solution, let's turn your idea into something practical.</p>
+                </div>
+                <a href="#contact" class="cta-button">
+                    <span class="btn-text">Start a Project</span>
+                    <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose WonderTech -->
+    <section class="why" id="why" aria-labelledby="why-heading">
+        <div class="why-ambient" aria-hidden="true"></div>
+        <div class="container">
+            <div class="why-layout">
+                <div class="why-aside">
+                    <div class="why-intro" data-animate>
+                        <span class="section-tag">The WonderTech Difference</span>
+                        <h2 id="why-heading" class="section-title why-heading">Not Just Another Technology Agency.</h2>
+                        <p class="why-lead">
+                            We believe great technology starts with understanding the problem. Our approach combines thoughtful engineering, practical innovation and the right tools to build solutions that make a meaningful difference.
+                        </p>
+                    </div>
+
+                    <div class="why-process" data-animate aria-hidden="true">
+                        <div class="why-process-glow"></div>
+                        <ol class="process-flow">
+                            <li class="process-step">
+                                <span class="process-icon"><i class="fas fa-lightbulb"></i></span>
+                                <span class="process-label">Idea</span>
+                            </li>
+                            <li class="process-connector" aria-hidden="true"></li>
+                            <li class="process-step">
+                                <span class="process-icon"><i class="fas fa-code"></i></span>
+                                <span class="process-label">Engineering</span>
+                            </li>
+                            <li class="process-connector" aria-hidden="true"></li>
+                            <li class="process-step">
+                                <span class="process-icon"><i class="fas fa-brain"></i></span>
+                                <span class="process-label">Intelligence</span>
+                            </li>
+                            <li class="process-connector" aria-hidden="true"></li>
+                            <li class="process-step process-step--final">
+                                <span class="process-icon"><i class="fas fa-rocket"></i></span>
+                                <span class="process-label">Solution</span>
+                            </li>
+                        </ol>
+                        <div class="process-panel">
+                            <span class="process-panel-tag">Engineering path</span>
+                            <p>From understanding the challenge to delivering working technology.</p>
                         </div>
                     </div>
                 </div>
-                <div class="team-member" data-animate>
-                    <div class="member-image">
-                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=100&auto=format"
-                            alt="Pratik Gupta">
-                    </div>
-                    <div class="member-info">
-                        <h4 class="member-name">Pratik Gupta</h4>
-                        <span class="member-role">Co-Founder & COO</span>
-                        <div class="member-social">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <div class="why-points">
+                    <article class="why-point" data-animate tabindex="0">
+                        <span class="why-point-number">01</span>
+                        <div class="why-point-body">
+                            <h3>Built Around Your Needs</h3>
+                            <p>We don't believe in forcing every business into the same solution. We take time to understand your requirements and develop technology that fits your goals, workflows and challenges.</p>
                         </div>
-                    </div>
+                    </article>
+                    <article class="why-point" data-animate tabindex="0">
+                        <span class="why-point-number">02</span>
+                        <div class="why-point-body">
+                            <h3>Engineering Beyond the Surface</h3>
+                            <p>We focus on more than appearance. We consider functionality, maintainability, performance and the technical foundations that make software useful and dependable.</p>
+                        </div>
+                    </article>
+                    <article class="why-point" data-animate tabindex="0">
+                        <span class="why-point-number">03</span>
+                        <div class="why-point-body">
+                            <h3>Intelligent Technology, Practical Results</h3>
+                            <p>We explore AI, automation and modern software technologies where they genuinely add value. We don't add AI simply because it is fashionable.</p>
+                        </div>
+                    </article>
+                    <article class="why-point" data-animate tabindex="0">
+                        <span class="why-point-number">04</span>
+                        <div class="why-point-body">
+                            <h3>Flexible and Scalable Solutions</h3>
+                            <p>We build with future improvements in mind, making it easier to extend functionality as your organisation, requirements and operations evolve.</p>
+                        </div>
+                    </article>
+                    <article class="why-point" data-animate tabindex="0">
+                        <span class="why-point-number">05</span>
+                        <div class="why-point-body">
+                            <h3>Multiple Technologies, One Engineering Approach</h3>
+                            <p>Our capabilities span web development, mobile applications, backend systems, artificial intelligence, automation and data intelligence.</p>
+                        </div>
+                    </article>
+                    <article class="why-point" data-animate tabindex="0">
+                        <span class="why-point-number">06</span>
+                        <div class="why-point-body">
+                            <h3>Direct Founder-Led Collaboration</h3>
+                            <p>You work directly with the engineer designing and building your solution—from initial idea through launch—with faster turnaround, transparent progress, and no account-manager handoffs.</p>
+                        </div>
+                    </article>
                 </div>
-                <div class="team-member" data-animate>
-                    <div class="member-image">
-                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=800&q=100&auto=format"
-                            alt="Creative Director">
+            </div>
+
+            <ul class="why-principles" data-animate aria-label="Engineering principles">
+                <li>Problem-First Thinking</li>
+                <li>Clean Engineering</li>
+                <li>Practical Innovation</li>
+                <li>Continuous Improvement</li>
+                <li>User-Centred Design</li>
+            </ul>
+
+            <blockquote class="why-statement" data-animate>
+                <p>Good technology isn't about using the newest tools. It's about choosing the right tools to solve the right problems.</p>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- How We Work / Process -->
+    <section class="process" id="process" aria-labelledby="process-heading">
+        <div class="process-ambient" aria-hidden="true"></div>
+        <div class="container">
+            <div class="process-intro" data-animate>
+                <span class="section-tag">From Concept to Completion</span>
+                <h2 id="process-heading" class="section-title process-heading">
+                    A Clear Process. Thoughtful Engineering. Real Solutions.
+                </h2>
+                <p class="process-lead">
+                    Every successful project begins with understanding the problem. Our process brings structure to the journey, keeping you involved from the first conversation through development and delivery.
+                </p>
+            </div>
+
+            <ol class="process-timeline" data-animate>
+                <li class="process-stage" tabindex="0">
+                    <div class="stage-marker">
+                        <span class="stage-number">01</span>
+                        <span class="stage-icon" aria-hidden="true"><i class="fas fa-search"></i></span>
                     </div>
-                    <div class="member-info">
-                        <h4 class="member-name">Arjun Menon</h4>
-                        <span class="member-role">Chief Creative Officer</span>
-                        <div class="member-social">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
+                    <div class="stage-content">
+                        <span class="stage-phase">Discover</span>
+                        <h3 class="stage-title">Understanding Your Vision</h3>
+                        <p class="stage-desc">We start by discussing your idea, business objectives, challenges and expectations. We ask the right questions to understand what you need and what success should look like.</p>
+                        <div class="stage-deliverables">
+                            <h4>Deliverables</h4>
+                            <ul>
+                                <li>Initial consultation</li>
+                                <li>Requirements discovery</li>
+                                <li>Problem definition</li>
+                            </ul>
                         </div>
                     </div>
+                </li>
+
+                <li class="process-stage" tabindex="0">
+                    <div class="stage-marker">
+                        <span class="stage-number">02</span>
+                        <span class="stage-icon" aria-hidden="true"><i class="fas fa-compass-drafting"></i></span>
+                    </div>
+                    <div class="stage-content">
+                        <span class="stage-phase">Define</span>
+                        <h3 class="stage-title">Planning the Right Solution</h3>
+                        <p class="stage-desc">We translate your requirements into a practical technical direction, identifying the necessary features, technologies, architecture and implementation approach.</p>
+                        <div class="stage-deliverables">
+                            <h4>Deliverables</h4>
+                            <ul>
+                                <li>Project scope</li>
+                                <li>Feature definition</li>
+                                <li>Technical planning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="process-stage" tabindex="0">
+                    <div class="stage-marker">
+                        <span class="stage-number">03</span>
+                        <span class="stage-icon" aria-hidden="true"><i class="fas fa-pen-ruler"></i></span>
+                    </div>
+                    <div class="stage-content">
+                        <span class="stage-phase">Design</span>
+                        <h3 class="stage-title">Creating the Experience</h3>
+                        <p class="stage-desc">We establish the structure, interface and user experience of the solution. We focus on clarity, usability and an interface that serves its intended users.</p>
+                        <div class="stage-deliverables">
+                            <h4>Deliverables</h4>
+                            <ul>
+                                <li>User interface design</li>
+                                <li>User experience planning</li>
+                                <li>Interface structure</li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="process-stage" tabindex="0">
+                    <div class="stage-marker">
+                        <span class="stage-number">04</span>
+                        <span class="stage-icon" aria-hidden="true"><i class="fas fa-terminal"></i></span>
+                    </div>
+                    <div class="stage-content">
+                        <span class="stage-phase">Develop</span>
+                        <h3 class="stage-title">Engineering the Solution</h3>
+                        <p class="stage-desc">We implement the agreed solution, building its frontend, backend, database, integrations and intelligent features as required by the project.</p>
+                        <div class="stage-deliverables">
+                            <h4>Deliverables</h4>
+                            <ul>
+                                <li>Software development</li>
+                                <li>API and database integration</li>
+                                <li>AI and automation implementation where applicable</li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="process-stage" tabindex="0">
+                    <div class="stage-marker">
+                        <span class="stage-number">05</span>
+                        <span class="stage-icon" aria-hidden="true"><i class="fas fa-vial"></i></span>
+                    </div>
+                    <div class="stage-content">
+                        <span class="stage-phase">Test</span>
+                        <h3 class="stage-title">Refining Every Detail</h3>
+                        <p class="stage-desc">We evaluate the implementation, identify issues and make improvements to functionality, responsiveness, usability and reliability before delivery.</p>
+                        <div class="stage-deliverables">
+                            <h4>Deliverables</h4>
+                            <ul>
+                                <li>Functional testing</li>
+                                <li>Bug fixing</li>
+                                <li>Quality improvements</li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="process-stage" tabindex="0">
+                    <div class="stage-marker">
+                        <span class="stage-number">06</span>
+                        <span class="stage-icon" aria-hidden="true"><i class="fas fa-flag-checkered"></i></span>
+                    </div>
+                    <div class="stage-content">
+                        <span class="stage-phase">Deliver</span>
+                        <h3 class="stage-title">Ready for the Next Step</h3>
+                        <p class="stage-desc">We prepare the completed solution for handover or deployment, explain how to use it and discuss possible future improvements.</p>
+                        <div class="stage-deliverables">
+                            <h4>Deliverables</h4>
+                            <ul>
+                                <li>Deployment or handover</li>
+                                <li>Basic usage guidance</li>
+                                <li>Future improvement planning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+            </ol>
+
+            <aside class="process-collab" data-animate>
+                <div class="collab-icon" aria-hidden="true"><i class="fas fa-handshake"></i></div>
+                <div class="collab-copy">
+                    <h3>You're part of the process.</h3>
+                    <p>We believe good solutions come from collaboration. We keep communication open, share progress and involve you in important project decisions throughout implementation.</p>
                 </div>
-                <div class="team-member" data-animate>
-                    <div class="member-image">
-                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=100&auto=format"
-                            alt="Strategy Head">
+            </aside>
+
+            <div class="process-cta" data-animate>
+                <div class="process-cta-copy">
+                    <h3>Have a project in mind?</h3>
+                    <p>Let's start with a conversation about what you want to build.</p>
+                </div>
+                <a href="#contact" class="cta-button">
+                    <span class="btn-text">Start a Conversation</span>
+                    <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engineering Expertise -->
+    <section class="expertise" id="expertise" aria-labelledby="expertise-heading">
+        <div class="expertise-ambient" aria-hidden="true"></div>
+        <div class="container">
+            <div class="expertise-intro" data-animate>
+                <span class="section-tag">Our Engineering Capabilities</span>
+                <h2 id="expertise-heading" class="section-title expertise-heading">The Technology Behind Better Solutions.</h2>
+                <p class="expertise-lead">
+                    The right solution requires the right technical foundation. We work across modern programming languages, frameworks and intelligent technologies to develop software that addresses real-world challenges.
+                </p>
+            </div>
+
+            <div class="expertise-layout">
+                <div class="expertise-core" data-animate aria-hidden="true">
+                    <div class="core-glow"></div>
+                    <div class="core-ring core-ring--outer"></div>
+                    <div class="core-ring core-ring--mid"></div>
+                    <div class="core-hub">
+                        <span class="core-hub-mark">WT</span>
+                        <span class="core-hub-label">Engineering Ecosystem</span>
                     </div>
-                    <div class="member-info">
-                        <h4 class="member-name">Priya Sharma</h4>
-                        <span class="member-role">Head of Strategy</span>
-                        <div class="member-social">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
+                    <div class="core-orbit core-orbit--1"><span>Backend</span></div>
+                    <div class="core-orbit core-orbit--2"><span>Frontend</span></div>
+                    <div class="core-orbit core-orbit--3"><span>Mobile</span></div>
+                    <div class="core-orbit core-orbit--4"><span>AI</span></div>
+                    <div class="core-orbit core-orbit--5"><span>Automation</span></div>
+                    <div class="core-orbit core-orbit--6"><span>Data</span></div>
+                </div>
+
+                <div class="expertise-groups">
+                    <article class="expertise-group" data-animate tabindex="0">
+                        <div class="expertise-group-head">
+                            <span class="expertise-group-number">01</span>
+                            <h3>Backend Engineering</h3>
                         </div>
-                    </div>
+                        <ul class="expertise-pills">
+                            <li>PHP</li>
+                            <li>Laravel</li>
+                            <li>Python</li>
+                            <li>FastAPI</li>
+                            <li>REST APIs</li>
+                        </ul>
+                    </article>
+                    <article class="expertise-group" data-animate tabindex="0">
+                        <div class="expertise-group-head">
+                            <span class="expertise-group-number">02</span>
+                            <h3>Frontend Engineering</h3>
+                        </div>
+                        <ul class="expertise-pills">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>React</li>
+                            <li>Next.js</li>
+                            <li>Bootstrap</li>
+                        </ul>
+                    </article>
+                    <article class="expertise-group" data-animate tabindex="0">
+                        <div class="expertise-group-head">
+                            <span class="expertise-group-number">03</span>
+                            <h3>Mobile Development</h3>
+                        </div>
+                        <ul class="expertise-pills">
+                            <li>React Native</li>
+                            <li>Expo</li>
+                        </ul>
+                    </article>
+                    <article class="expertise-group" data-animate tabindex="0">
+                        <div class="expertise-group-head">
+                            <span class="expertise-group-number">04</span>
+                            <h3>Artificial Intelligence</h3>
+                        </div>
+                        <ul class="expertise-pills">
+                            <li>Python</li>
+                            <li>LangChain</li>
+                            <li>LangGraph</li>
+                            <li>Large Language Models</li>
+                            <li>Retrieval-Augmented Generation (RAG)</li>
+                            <li>AI Agents</li>
+                        </ul>
+                    </article>
+                    <article class="expertise-group" data-animate tabindex="0">
+                        <div class="expertise-group-head">
+                            <span class="expertise-group-number">05</span>
+                            <h3>Automation &amp; Integration</h3>
+                        </div>
+                        <ul class="expertise-pills">
+                            <li>n8n</li>
+                            <li>API Integrations</li>
+                            <li>Workflow Automation</li>
+                            <li>System Integration</li>
+                        </ul>
+                    </article>
+                    <article class="expertise-group" data-animate tabindex="0">
+                        <div class="expertise-group-head">
+                            <span class="expertise-group-number">06</span>
+                            <h3>Data &amp; Databases</h3>
+                        </div>
+                        <ul class="expertise-pills">
+                            <li>MySQL</li>
+                            <li>PostgreSQL</li>
+                            <li>SQL</li>
+                            <li>Power BI</li>
+                            <li>Data Analytics</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Awards Section -->
-    <section class="awards" id="awards">
+    <!-- Contact / Project Enquiry -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+        <div class="contact-ambient" aria-hidden="true"></div>
         <div class="container">
-            <div class="section-header center">
-                <span class="section-tag">Recognition</span>
-                <h2 class="section-title">
-                    <span class="title-line">Awards &</span>
-                    <span class="title-line highlight">Accolades</span>
-                </h2>
+            <div class="contact-intro" data-animate>
+                <span class="section-tag">Let's Build Something Meaningful</span>
+                <h2 id="contact-heading" class="section-title contact-heading">Have an Idea? Let's Engineer It.</h2>
+                <p class="contact-lead">
+                    Whether you're looking to build a website, develop custom software, integrate AI into your business or automate everyday operations, we'd love to hear what you're working on.
+                </p>
+                <p class="contact-support">
+                    Tell us a little about your project. We'll review your enquiry and explore how we can help.
+                </p>
             </div>
-            <div class="awards-marquee">
-                <div class="marquee-track">
-                    <div class="award-item">
-                        <i class="fas fa-trophy"></i>
-                        <span>Cannes Lions 2024</span>
-                    </div>
-                    <div class="award-item">
-                        <i class="fas fa-award"></i>
-                        <span>D&AD Pencil</span>
-                    </div>
-                    <div class="award-item">
-                        <i class="fas fa-star"></i>
-                        <span>One Show Gold</span>
-                    </div>
-                    <div class="award-item">
-                        <i class="fas fa-medal"></i>
-                        <span>Effie Awards India</span>
-                    </div>
-                    <div class="award-item">
-                        <i class="fas fa-gem"></i>
-                        <span>Webby Winner</span>
-                    </div>
-                    <div class="award-item">
-                        <i class="fas fa-trophy"></i>
-                        <span>Clio Awards</span>
-                    </div>
-                    <div class="award-item">
-                        <i class="fas fa-award"></i>
-                        <span>Kyoorius Blue Elephant</span>
-                    </div>
-                    <div class="award-item">
-                        <i class="fas fa-star"></i>
-                        <span>Spikes Asia</span>
-                    </div>
-                    <!-- Duplicate for seamless loop -->
-                    <div class="award-item">
-                        <i class="fas fa-trophy"></i>
-                        <span>Cannes Lions 2024</span>
-                    </div>
-                    <div class="award-item">
-                        <i class="fas fa-award"></i>
-                        <span>D&AD Pencil</span>
-                    </div>
-                    <div class="award-item">
-                        <i class="fas fa-star"></i>
-                        <span>One Show Gold</span>
-                    </div>
-                    <div class="award-item">
-                        <i class="fas fa-medal"></i>
-                        <span>Effie Awards India</span>
-                    </div>
-                </div>
-            </div>
-            <div class="news-grid">
-                <div class="news-card" data-animate>
-                    <div class="news-image">
-                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=100&auto=format"
-                            alt="Award ceremony">
-                    </div>
-                    <div class="news-date">Dec 2024</div>
-                    <h3 class="news-title">FoxyMoron Wins Grand Prix at Goafest for Spotify Campaign</h3>
-                    <p class="news-excerpt">Our integrated campaign for Spotify Wrapped takes home the coveted Grand
-                        Prix in the Digital category at Goafest 2024.</p>
-                    <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
-                </div>
-                <div class="news-card" data-animate>
-                    <div class="news-image">
-                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=100&auto=format"
-                            alt="New office">
-                    </div>
-                    <div class="news-date">Nov 2024</div>
-                    <h3 class="news-title">New Singapore Office: FoxyMoron Expands APAC Footprint</h3>
-                    <p class="news-excerpt">Strategic expansion to Southeast Asia with new regional headquarters in
-                        Singapore, serving clients across APAC markets.</p>
-                    <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
-                </div>
-                <div class="news-card" data-animate>
-                    <div class="news-image">
-                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=800&q=100&auto=format"
-                            alt="Campaign India">
-                    </div>
-                    <div class="news-date">Oct 2024</div>
-                    <h3 class="news-title">Ranked #3 in Campaign India's Top Digital Agencies 2024</h3>
-                    <p class="news-excerpt">Recognized for consistent creative excellence and business impact across
-                        client portfolios spanning FMCG, tech, and finance.</p>
-                    <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
             <div class="contact-wrapper">
-                <div class="contact-info">
-                    <div class="section-header">
-                        <span class="section-tag">Get in Touch</span>
-                        <h2 class="section-title">
-                            <span class="title-line">FONE A</span>
-                            <span class="title-line highlight">FOX</span>
-                        </h2>
+                <aside class="contact-panel" data-animate>
+                    <div class="contact-panel-glow" aria-hidden="true"></div>
+                    <h3 class="contact-panel-title">Have a project in mind?</h3>
+                    <p class="contact-panel-text">Let's start with a conversation.</p>
+
+                    <div class="contact-detail-block">
+                        <span class="contact-detail-label"><i class="fas fa-envelope" aria-hidden="true"></i> Email</span>
+                        <a class="contact-link contact-link--email" href="mailto:wonderawayiwu@gmail.com">
+                            wonderawayiwu@gmail.com
+                        </a>
                     </div>
-                    <p class="contact-desc">Got a project in mind? We'd love to hear from you. Drop us a line and let's
-                        create something extraordinary together.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <a href="mailto:hello@foxymoron.in">hello@foxymoron.in</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <a href="tel:+912226556677">+91 22 2655 6677</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>WeWork Enam Sambhav, Bandra Kurla Complex, Mumbai 400051</span>
-                        </div>
+
+                    <div class="contact-detail-block">
+                        <span class="contact-detail-label"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</span>
+                        <a
+                            class="contact-whatsapp-btn"
+                            href="https://wa.me/233546004395?text=Hello%20WonderTech%20Solutions%2C%20I%27m%20interested%20in%20discussing%20a%20project."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>Chat on WhatsApp</span>
+                        </a>
+                        <p class="contact-phone-note">
+                            <a class="contact-link" href="tel:+233546004395">+233 54 600 4395</a>
+                            <span aria-hidden="true"> · </span>
+                            <span>Ghana: 0546004395</span>
+                        </p>
                     </div>
-                    <div class="office-locations">
-                        <h4>Our Offices</h4>
-                        <div class="locations-grid">
-                            <div class="location">
-                                <strong>Mumbai</strong>
-                                <span>Headquarters</span>
-                            </div>
-                            <div class="location">
-                                <strong>Delhi NCR</strong>
-                                <span>North India</span>
-                            </div>
-                            <div class="location">
-                                <strong>Bangalore</strong>
-                                <span>South India</span>
-                            </div>
-                            <div class="location">
-                                <strong>Singapore</strong>
-                                <span>APAC</span>
-                            </div>
-                        </div>
+
+                    <div class="contact-detail-block">
+                        <span class="contact-detail-label"><i class="fas fa-location-dot" aria-hidden="true"></i> Location</span>
+                        <p>Ghana · Working with clients locally and internationally.</p>
                     </div>
-                    <div class="social-links">
-                        <a href="https://instagram.com/foxymoron" target="_blank" class="social-link"><i
-                                class="fab fa-instagram"></i></a>
-                        <a href="https://facebook.com/foxymoron" target="_blank" class="social-link"><i
-                                class="fab fa-facebook-f"></i></a>
-                        <a href="https://linkedin.com/company/foxymoron" target="_blank" class="social-link"><i
-                                class="fab fa-linkedin-in"></i></a>
-                        <a href="https://twitter.com/foxymoron" target="_blank" class="social-link"><i
-                                class="fab fa-twitter"></i></a>
-                        <a href="https://youtube.com/foxymoron" target="_blank" class="social-link"><i
-                                class="fab fa-youtube"></i></a>
+
+                    <div class="contact-detail-block">
+                        <span class="contact-detail-label"><i class="fas fa-layer-group" aria-hidden="true"></i> Project enquiries</span>
+                        <ul class="contact-service-tags">
+                            <li>Website Development</li>
+                            <li>Custom Software</li>
+                            <li>Mobile Applications</li>
+                            <li>AI Solutions</li>
+                            <li>Business Automation</li>
+                            <li>Data Analytics</li>
+                        </ul>
                     </div>
-                </div>
-                <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contactForm">
+                </aside>
+
+                <div class="contact-form-wrapper" data-animate>
+                    <div id="formStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+
+                    <form
+                        class="contact-form"
+                        id="contactForm"
+                        name="project-enquiry"
+                        method="POST"
+                        action="/"
+                        data-netlify="true"
+                        data-netlify-honeypot="bot-field"
+                    >
+                        <input type="hidden" name="form-name" value="project-enquiry">
+
+                        <p class="form-honeypot" aria-hidden="true">
+                            <label>
+                                Don’t fill this out if you’re human:
+                                <input type="text" name="bot-field" tabindex="-1" autocomplete="off">
+                            </label>
+                        </p>
+
                         <div class="form-row">
                             <div class="form-group">
-                                <input type="text" id="name" name="name" required>
-                                <label for="name">Your Name</label>
-                                <span class="focus-border"></span>
+                                <label for="fullName">Full Name <span class="req" aria-hidden="true">*</span></label>
+                                <input type="text" id="fullName" name="fullName" autocomplete="name" required aria-required="true">
                             </div>
                             <div class="form-group">
-                                <input type="email" id="email" name="email" required>
-                                <label for="email">Work Email</label>
-                                <span class="focus-border"></span>
+                                <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                                <input type="email" id="email" name="email" autocomplete="email" required aria-required="true">
                             </div>
                         </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <input type="text" id="company" name="company" required>
-                                <label for="company">Company Name</label>
-                                <span class="focus-border"></span>
-                            </div>
-                            <div class="form-group">
-                                <input type="tel" id="phone" name="phone">
-                                <label for="phone">Phone (Optional)</label>
-                                <span class="focus-border"></span>
-                            </div>
-                        </div>
+
                         <div class="form-group">
-                            <select id="service" name="service" required>
-                                <option value="" disabled selected></option>
-                                <option value="branding">Brand Strategy & Identity</option>
-                                <option value="digital">Digital Marketing</option>
-                                <option value="content">Content & Video Production</option>
-                                <option value="web">Web & App Development</option>
-                                <option value="social">Social Media Management</option>
-                                <option value="other">Other</option>
+                            <label for="company">Company or Organisation <span class="optional">(optional)</span></label>
+                            <input type="text" id="company" name="company" autocomplete="organization">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">What service do you need? <span class="req" aria-hidden="true">*</span></label>
+                            <select id="service" name="service" required aria-required="true">
+                                <option value="" disabled selected>Select a service</option>
+                                <option value="Website Development">Website Development</option>
+                                <option value="Web Application Development">Web Application Development</option>
+                                <option value="Mobile Application Development">Mobile Application Development</option>
+                                <option value="Custom Business Software">Custom Business Software</option>
+                                <option value="AI Chatbot Development">AI Chatbot Development</option>
+                                <option value="AI Integration and AI Agents">AI Integration and AI Agents</option>
+                                <option value="Business Process Automation">Business Process Automation</option>
+                                <option value="Data Analytics and Power BI">Data Analytics and Power BI</option>
+                                <option value="API Development and Integration">API Development and Integration</option>
+                                <option value="Other / Not Sure Yet">Other / Not Sure Yet</option>
                             </select>
-                            <label for="service">What are you looking for?</label>
-                            <span class="focus-border"></span>
                         </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="budget">Estimated Project Budget <span class="optional">(optional)</span></label>
+                                <select id="budget" name="budget">
+                                    <option value="" selected>Select a range</option>
+                                    <option value="Not sure yet — let's discuss">Not sure yet — let's discuss</option>
+                                    <option value="GHS 2,500 – GHS 5,000 (~$200 – $400)">GHS 2,500 – GHS 5,000 (~$200 – $400)</option>
+                                    <option value="GHS 5,000 – GHS 15,000 (~$400 – $1,200)">GHS 5,000 – GHS 15,000 (~$400 – $1,200)</option>
+                                    <option value="GHS 15,000 – GHS 35,000 (~$1,200 – $3,000)">GHS 15,000 – GHS 35,000 (~$1,200 – $3,000)</option>
+                                    <option value="GHS 35,000+ ($3,000+)">GHS 35,000+ ($3,000+)</option>
+                                    <option value="Prefer to discuss privately">Prefer to discuss privately</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMethod">Preferred Contact Method <span class="optional">(optional)</span></label>
+                                <select id="contactMethod" name="contactMethod">
+                                    <option value="" selected>Select a method</option>
+                                    <option value="Email">Email</option>
+                                    <option value="WhatsApp">WhatsApp</option>
+                                    <option value="Phone">Phone</option>
+                                </select>
+                            </div>
+                        </div>
+
                         <div class="form-group">
-                            <textarea id="message" name="message" rows="4" required></textarea>
-                            <label for="message">Tell us about your project</label>
-                            <span class="focus-border"></span>
+                            <label for="projectDescription">Project Description <span class="req" aria-hidden="true">*</span></label>
+                            <textarea
+                                id="projectDescription"
+                                name="projectDescription"
+                                rows="5"
+                                required
+                                aria-required="true"
+                                placeholder="Tell us what you're trying to build, the problem you're facing or the solution you have in mind..."
+                            ></textarea>
                         </div>
-                        <button type="submit" class="submit-btn">
-                            <span class="btn-text">Send Message</span>
-                            <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
+
+                        <div class="form-consent">
+                            <input type="checkbox" id="consent" name="consent" value="yes" required aria-required="true">
+                            <label for="consent">I agree that WonderTech Solutions may contact me about this enquiry. <span class="req" aria-hidden="true">*</span></label>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="contactSubmit">
+                            <span class="btn-text">Send Project Enquiry</span>
+                            <span class="btn-icon" aria-hidden="true"><i class="fas fa-paper-plane"></i></span>
                         </button>
+                        <p class="form-reassurance">
+                            <i class="fas fa-shield-halved" aria-hidden="true"></i>
+                            <span>No obligation. Typical response within 24 hours via email or WhatsApp.</span>
+                        </p>
                     </form>
+
+                    <div id="formSuccess" class="form-success" tabindex="-1" role="status" aria-live="polite" hidden>
+                        <div class="form-success-icon" aria-hidden="true"><i class="fas fa-circle-check"></i></div>
+                        <h3>Enquiry received</h3>
+                        <p>Thank you. Your project enquiry has been submitted. We'll review it and get back to you.</p>
+                        <button type="button" class="cta-button secondary" id="formResetBtn">Send another enquiry</button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -717,64 +1531,187 @@
 
     <!-- Footer -->
     <footer class="footer">
+        <div class="footer-ambient" aria-hidden="true"></div>
         <div class="container">
-            <div class="footer-content">
+            <div class="footer-top">
                 <div class="footer-brand">
-                    <div class="footer-logo">
-                        <span class="logo-main">FOXY</span><span class="logo-highlight">MORON</span>
-                    </div>
-                    <p class="footer-tagline">Award-winning creative agency helping brands tell stories that matter.
-                        Part of the Zoo Media network.</p>
-                    <div class="footer-certifications">
-                        <span>Google Premier Partner</span>
-                        <span>Meta Business Partner</span>
+                    <a href="#home" class="brand-lockup footer-logo" aria-label="WonderTech Solutions home">
+                        <img
+                            src="assets/brand/wondertech-logo-light.svg"
+                            alt="WonderTech Solutions"
+                            class="brand-logo brand-logo--footer"
+                            width="220"
+                            height="44"
+                        >
+                    </a>
+                    <p class="footer-tagline">Engineering intelligent digital solutions for businesses ready to move forward.</p>
+                    <p class="footer-desc">
+                        We combine software engineering, artificial intelligence, automation and data intelligence to turn complex challenges into practical technology.
+                    </p>
+                    <div class="footer-contact-meta">
+                        <p><i class="fas fa-location-dot" aria-hidden="true"></i> Ghana · Working with clients locally and internationally.</p>
+                        <p>
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <a class="contact-link" href="mailto:wonderawayiwu@gmail.com">wonderawayiwu@gmail.com</a>
+                        </p>
+                        <p>
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <a
+                                class="contact-link"
+                                href="https://wa.me/233546004395?text=Hello%20WonderTech%20Solutions%2C%20I%27m%20interested%20in%20discussing%20a%20project."
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >WhatsApp · +233 54 600 4395</a>
+                        </p>
                     </div>
                 </div>
+
                 <div class="footer-links">
                     <div class="footer-column">
-                        <h4>Company</h4>
+                        <h4>Explore</h4>
                         <ul>
                             <li><a href="#home">Home</a></li>
-                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#solutions">Solutions</a></li>
                             <li><a href="#work">Our Work</a></li>
-                            <li><a href="#">Careers</a></li>
+                            <li><a href="#process">How We Work</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Capabilities</h4>
+                        <ul>
+                            <li><a href="#services">Software Engineering</a></li>
+                            <li><a href="#services">Artificial Intelligence</a></li>
+                            <li><a href="#services">Business Automation</a></li>
+                            <li><a href="#services">Data Intelligence</a></li>
+                            <li><a href="#expertise">Technology Expertise</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Get in Touch</h4>
+                        <ul>
                             <li><a href="#contact">Contact</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Services</h4>
-                        <ul>
-                            <li><a href="#">Brand Strategy</a></li>
-                            <li><a href="#">Digital Marketing</a></li>
-                            <li><a href="#">Content Production</a></li>
-                            <li><a href="#">Web Development</a></li>
-                            <li><a href="#">Social Media</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Connect</h4>
-                        <ul>
-                            <li><a href="https://instagram.com/foxymoron" target="_blank">Instagram</a></li>
-                            <li><a href="https://linkedin.com/company/foxymoron" target="_blank">LinkedIn</a></li>
-                            <li><a href="https://twitter.com/foxymoron" target="_blank">Twitter</a></li>
-                            <li><a href="https://youtube.com/foxymoron" target="_blank">YouTube</a></li>
-                            <li><a href="https://behance.net/foxymoron" target="_blank">Behance</a></li>
+                            <li><a href="#contact">Start a Project</a></li>
+                            <li><a href="mailto:wonderawayiwu@gmail.com">Email Us</a></li>
+                            <li>
+                                <a
+                                    href="https://wa.me/233546004395?text=Hello%20WonderTech%20Solutions%2C%20I%27m%20interested%20in%20discussing%20a%20project."
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >WhatsApp</a>
+                            </li>
                         </ul>
                     </div>
                 </div>
             </div>
+
             <div class="footer-bottom">
-                <p>&copy; 2024 FoxyMoron Digital Pvt. Ltd. All rights reserved.</p>
+                <p>&copy; <span id="footerYear">2026</span> WonderTech Solutions. All rights reserved.</p>
                 <div class="footer-legal">
-                    <a href="#">Privacy Policy</a>
-                    <a href="#">Terms of Service</a>
-                    <a href="#">Cookie Policy</a>
+                    <a href="privacy.html" class="footer-legal-link">Privacy Policy</a>
+                    <a href="terms.html" class="footer-legal-link">Terms of Service</a>
                 </div>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- Floating WhatsApp contact -->
+    <a
+        class="whatsapp-float"
+        href="https://wa.me/233546004395?text=Hello%20WonderTech%20Solutions%2C%20I%27m%20interested%20in%20discussing%20a%20project."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with WonderTech Solutions on WhatsApp"
+    >
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <!--
+      Structured data placeholders — replace before launch:
+      - YOUR-PRODUCTION-DOMAIN.example → final production origin
+      Do not invent addresses, ratings, reviews or registration numbers.
+    -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://YOUR-PRODUCTION-DOMAIN.example/#organization",
+          "name": "WonderTech Solutions",
+          "url": "https://YOUR-PRODUCTION-DOMAIN.example/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://YOUR-PRODUCTION-DOMAIN.example/assets/brand/wondertech-logo-light.svg"
+          },
+          "description": "WonderTech Solutions builds modern websites, custom software, mobile applications, AI-powered solutions and business automation systems for businesses in Ghana and beyond.",
+          "email": "wonderawayiwu@gmail.com",
+          "telephone": "+233546004395",
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Ghana"
+            },
+            "Worldwide"
+          ],
+          "knowsAbout": [
+            "Website development",
+            "Web application development",
+            "Custom software development",
+            "Mobile app development",
+            "AI chatbot development",
+            "AI integration",
+            "AI agents and automation",
+            "Business process automation",
+            "Data analytics",
+            "Power BI dashboards"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://YOUR-PRODUCTION-DOMAIN.example/#website",
+          "name": "WonderTech Solutions",
+          "url": "https://YOUR-PRODUCTION-DOMAIN.example/",
+          "description": "WonderTech Solutions | Web Development, AI & Custom Software",
+          "publisher": {
+            "@id": "https://YOUR-PRODUCTION-DOMAIN.example/#organization"
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://YOUR-PRODUCTION-DOMAIN.example/#service",
+          "name": "WonderTech Solutions",
+          "url": "https://YOUR-PRODUCTION-DOMAIN.example/",
+          "image": "https://YOUR-PRODUCTION-DOMAIN.example/assets/images/og-wondertech-solutions.png",
+          "description": "Software engineering, artificial intelligence, business automation and data intelligence services for organisations in Ghana and internationally.",
+          "provider": {
+            "@id": "https://YOUR-PRODUCTION-DOMAIN.example/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Ghana"
+          },
+          "serviceType": [
+            "Website development",
+            "Web application development",
+            "Custom software development",
+            "Mobile app development",
+            "AI chatbot development",
+            "AI integration",
+            "Business process automation",
+            "Data analytics and Power BI dashboards"
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="chatbot/chatbot.css">
+    <script src="script.js" defer></script>
+    <script src="chatbot/retrieval/retrieval.js" defer></script>
+    <script src="chatbot/chatbot.js" defer></script>
 </body>
 
 </html>

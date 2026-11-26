@@ -1,0 +1,8 @@
+# WonderTech Solutions — robots.txt
+# Replace YOUR-PRODUCTION-DOMAIN.example with the final production origin before launch.
+# CSS, JavaScript and image assets are intentionally crawlable.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-PRODUCTION-DOMAIN.example/sitemap.xml

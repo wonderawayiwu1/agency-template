@@ -1,0 +1,108 @@
+{
+  "id": "process",
+  "category": "process",
+  "version": "1.0.0",
+  "entries": [
+    {
+      "id": "process-overview",
+      "title": "WonderTech development process overview",
+      "summary": "WonderTech follows a clear process from discovery through delivery with client involvement.",
+      "content": "WonderTech Solutions follows a structured development process: Discovery, Requirements definition and planning, Design, Development, Testing and Delivery. Every successful project begins with understanding the problem. The process keeps clients involved from the first conversation through development and delivery.",
+      "keywords": [
+        "process",
+        "how we work",
+        "methodology",
+        "workflow",
+        "stages",
+        "steps"
+      ],
+      "priority": 1.2
+    },
+    {
+      "id": "process-discovery",
+      "title": "1. Discovery — Understanding Your Vision",
+      "summary": "WonderTech starts by understanding goals, challenges and what success should look like.",
+      "content": "Discovery stage: Understanding Your Vision. WonderTech starts by discussing the idea, business objectives, challenges and expectations. The team asks the right questions to understand what is needed and what success should look like. Deliverables include initial consultation, requirements discovery and problem definition.",
+      "keywords": [
+        "discovery",
+        "consultation",
+        "requirements discovery",
+        "understanding your vision",
+        "first step"
+      ],
+      "priority": 1.15
+    },
+    {
+      "id": "process-planning",
+      "title": "2. Requirements definition and planning",
+      "summary": "WonderTech turns requirements into scope, features and a practical technical direction.",
+      "content": "Planning stage: Planning the Right Solution. WonderTech translates requirements into a practical technical direction, identifying necessary features, technologies, architecture and implementation approach. Deliverables include project scope, feature definition and technical planning.",
+      "keywords": [
+        "planning",
+        "define",
+        "scope",
+        "requirements",
+        "feature definition",
+        "technical planning"
+      ],
+      "priority": 1.15
+    },
+    {
+      "id": "process-design",
+      "title": "3. Design — Creating the Experience",
+      "summary": "WonderTech designs structure, interface and user experience focused on clarity and usability.",
+      "content": "Design stage: Creating the Experience. WonderTech establishes the structure, interface and user experience of the solution, focusing on clarity, usability and an interface that serves its intended users. Deliverables include user interface design, user experience planning and interface structure.",
+      "keywords": [
+        "design",
+        "ui",
+        "ux",
+        "interface",
+        "user experience",
+        "creating the experience"
+      ],
+      "priority": 1.15
+    },
+    {
+      "id": "process-development",
+      "title": "4. Development — Engineering the Solution",
+      "summary": "WonderTech builds frontend, backend, databases, integrations and intelligent features as needed.",
+      "content": "Development stage: Engineering the Solution. WonderTech implements the agreed solution, building its frontend, backend, database, integrations and intelligent features as required by the project. Deliverables include software development, API and database integration, and AI and automation implementation where applicable.",
+      "keywords": [
+        "development",
+        "engineering",
+        "build",
+        "implementation",
+        "coding"
+      ],
+      "priority": 1.15
+    },
+    {
+      "id": "process-testing",
+      "title": "5. Testing — Refining Every Detail",
+      "summary": "WonderTech tests functionality, responsiveness, usability and reliability before delivery.",
+      "content": "Testing stage: Refining Every Detail. WonderTech evaluates the implementation, identifies issues and makes improvements to functionality, responsiveness, usability and reliability before delivery. Deliverables include functional testing, bug fixing and quality improvements.",
+      "keywords": [
+        "testing",
+        "qa",
+        "bug fixing",
+        "quality",
+        "refining"
+      ],
+      "priority": 1.15
+    },
+    {
+      "id": "process-delivery",
+      "title": "6. Delivery — Ready for the Next Step",
+      "summary": "WonderTech prepares handover or deployment and discusses possible future improvements.",
+      "content": "Delivery stage: Ready for the Next Step. WonderTech prepares the completed solution for handover or deployment, explains how to use it and discusses possible future improvements. Specific maintenance arrangements should be confirmed directly with WonderTech and must not be invented by the assistant.",
+      "keywords": [
+        "delivery",
+        "handover",
+        "deployment",
+        "launch",
+        "next step"
+      ],
+      "priority": 1.15
+    }
+  ]
+}

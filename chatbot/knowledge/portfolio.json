@@ -1,0 +1,59 @@
+{
+  "id": "portfolio",
+  "category": "portfolio",
+  "version": "1.0.0",
+  "entries": [
+    {
+      "id": "project-freecoat-ghana",
+      "title": "FreeCoat Ghana",
+      "summary": "Real client project: business website with AI chatbot integration and SEO improvements.",
+      "content": "FreeCoat Ghana is a real client project by WonderTech Solutions. Website: https://freecoatghana.com/. Category: Business Website and AI Integration. WonderTech contributed business website design and development, RAG-powered chatbot integration, and search engine optimisation improvements. The project strengthened the company's online presence, made services easier to discover and provided visitors with a more interactive experience. This is client work, not an independent experiment.",
+      "keywords": [
+        "freecoat",
+        "freecoat ghana",
+        "client project",
+        "portfolio",
+        "rag chatbot",
+        "seo",
+        "business website",
+        "case study"
+      ],
+      "projectType": "client",
+      "url": "https://freecoatghana.com/",
+      "priority": 1.3
+    },
+    {
+      "id": "project-digitour-ghana",
+      "title": "DigiTour Ghana",
+      "summary": "Independent tourism discovery platform project by WonderTech.",
+      "content": "DigiTour Ghana is an independent project by WonderTech Solutions, not a client project. Website: https://digitourgh.netlify.app/. Category: Tourism Discovery Platform. WonderTech contributed a tourism discovery interface, destination-focused content organisation and a responsive frontend experience. The platform is designed to help people explore destinations across Ghana and discover useful information about places to visit.",
+      "keywords": [
+        "digitour",
+        "digitour ghana",
+        "tourism",
+        "independent project",
+        "portfolio",
+        "ghana destinations"
+      ],
+      "projectType": "independent",
+      "url": "https://digitourgh.netlify.app/",
+      "priority": 1.2
+    },
+    {
+      "id": "project-experimental-technology",
+      "title": "Experimental Technology showcase",
+      "summary": "Experimental AI and software prototypes, not a completed client product.",
+      "content": "WonderTech Solutions maintains an experimental technology showcase for interfaces, software prototypes and emerging technology concepts developed through research and hands-on engineering. Category: AI and Software Engineering. This is experimental work and is not a live client product. It may later become a published case study or demo, but it should not be presented as completed client delivery.",
+      "keywords": [
+        "experimental",
+        "prototype",
+        "lab",
+        "research",
+        "showcase",
+        "ai experiments"
+      ],
+      "projectType": "experimental",
+      "priority": 1.05
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "contact",
+  "category": "contact",
+  "version": "1.0.0",
+  "entries": [
+    {
+      "id": "contact-email",
+      "title": "WonderTech Solutions email",
+      "summary": "Email WonderTech at wonderawayiwu@gmail.com.",
+      "content": "You can contact WonderTech Solutions by email at wonderawayiwu@gmail.com. Use email for project enquiries, questions about services or follow-up conversations.",
+      "keywords": [
+        "email",
+        "contact email",
+        "gmail",
+        "wonderawayiwu",
+        "mailto",
+        "write"
+      ],
+      "priority": 1.4
+    },
+    {
+      "id": "contact-whatsapp",
+      "title": "WonderTech Solutions WhatsApp",
+      "summary": "Chat with WonderTech on WhatsApp at +233546004395.",
+      "content": "You can contact WonderTech Solutions on WhatsApp at +233546004395. The WhatsApp chat link is https://wa.me/233546004395. The local Ghana number format is 0546004395. WhatsApp is a good option for quick project discussions.",
+      "keywords": [
+        "whatsapp",
+        "phone",
+        "number",
+        "call",
+        "chat",
+        "233546004395",
+        "0546004395",
+        "wa.me"
+      ],
+      "priority": 1.4
+    },
+    {
+      "id": "contact-start-project",
+      "title": "How to start a project with WonderTech",
+      "summary": "Start a project through the website contact form, email or WhatsApp.",
+      "content": "To start a project with WonderTech Solutions, use the project enquiry form on the website contact section, email wonderawayiwu@gmail.com, or message WhatsApp on +233546004395. Share a short description of what you want to build, the problem you are trying to solve and any relevant goals. WonderTech will review the enquiry and continue the conversation from there. The assistant cannot submit a project on your behalf.",
+      "keywords": [
+        "start a project",
+        "hire",
+        "enquiry",
+        "contact form",
+        "get started",
+        "begin",
+        "quote",
+        "proposal"
+      ],
+      "priority": 1.35
+    },
+    {
+      "id": "contact-unknown-commercial",
+      "title": "Pricing, timelines and arrangements",
+      "summary": "Pricing and delivery timelines are discussed directly with WonderTech.",
+      "content": "WonderTech Solutions does not publish fixed project prices or guaranteed delivery timelines on the website. Pricing, scope, timelines and maintenance arrangements depend on the project and should be discussed directly with WonderTech by email or WhatsApp. The assistant must not invent prices, deadlines or contractual terms.",
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "budget",
+        "timeline",
+        "how long",
+        "maintenance",
+        "quote",
+        "rate"
+      ],
+      "priority": 1.3
+    }
+  ]
+}

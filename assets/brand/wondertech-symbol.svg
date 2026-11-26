@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WonderTech Solutions symbol">
+  <title>WonderTech Solutions symbol</title>
+  <defs>
+    <linearGradient id="wtFrame" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="wtStroke" x1="14" y1="18" x2="50" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft rounded mark container -->
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#111B2E" stroke="url(#wtFrame)" stroke-width="2"/>
+  <!-- Geometric W — interconnected engineering path -->
+  <path d="M14 18 L22 46 L32 26 L42 46 L50 18"
+        fill="none"
+        stroke="url(#wtStroke)"
+        stroke-width="4.25"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+  <!-- Intelligence node at the W centre peak -->
+  <circle cx="32" cy="26" r="3.4" fill="#38BDF8"/>
+  <!-- Top terminal nodes -->
+  <circle cx="14" cy="18" r="2.4" fill="#2563EB"/>
+  <circle cx="50" cy="18" r="2.4" fill="#8B5CF6"/>
+</svg>

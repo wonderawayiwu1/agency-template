@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WonderTech Solutions">
+  <title>WonderTech Solutions</title>
+  <defs>
+    <linearGradient id="fFrame" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#080D19" stroke="url(#fFrame)" stroke-width="3"/>
+  <path d="M14 18 L22 46 L32 26 L42 46 L50 18"
+        fill="none"
+        stroke="#FFFFFF"
+        stroke-width="5"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+  <circle cx="32" cy="26" r="3.8" fill="#38BDF8"/>
+  <circle cx="14" cy="18" r="2.6" fill="#2563EB"/>
+  <circle cx="50" cy="18" r="2.6" fill="#8B5CF6"/>
+</svg>

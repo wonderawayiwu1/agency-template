@@ -1,4 +1,31 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Secrets — never commit API keys
+.env
+.env.*
+!.env.example
+chatbot/config.local.js
+
+# Local tooling leftovers
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
-.gitignore
+.gi.t
+
+# Unused local design/reference assets (not linked by the live site).
+# Keep og-wondertech-solutions.png — it is used for social sharing.
+assets/preview.mp4
+assets/images/thumbnail.png
+assets/images/hero-section.png
+assets/images/work-portfolio.png
+assets/images/team-section.png
+assets/images/services-section.png
+assets/images/awards-section.png
+assets/images/contact-form.png
+assets/images/preloader.png
+assets/images/2.png
+assets/images/3.png

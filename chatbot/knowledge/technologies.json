@@ -1,0 +1,103 @@
+{
+  "id": "technologies",
+  "category": "technologies",
+  "version": "1.0.0",
+  "entries": [
+    {
+      "id": "tech-backend",
+      "title": "Backend engineering technologies",
+      "summary": "WonderTech works with PHP, Laravel, Python, FastAPI and REST APIs.",
+      "content": "WonderTech Solutions backend engineering technologies include PHP, Laravel, Python, FastAPI and REST APIs. These technologies are used to build server-side applications, APIs and integrations for websites, business systems and intelligent products.",
+      "keywords": [
+        "backend",
+        "php",
+        "laravel",
+        "python",
+        "fastapi",
+        "rest apis",
+        "api",
+        "server"
+      ],
+      "priority": 1.1
+    },
+    {
+      "id": "tech-frontend",
+      "title": "Frontend engineering technologies",
+      "summary": "WonderTech works with HTML5, CSS3, JavaScript, React, Next.js and Bootstrap.",
+      "content": "WonderTech Solutions frontend engineering technologies include HTML5, CSS3, JavaScript, React, Next.js and Bootstrap. These technologies are used to create responsive interfaces and web experiences for business websites and applications.",
+      "keywords": [
+        "frontend",
+        "html5",
+        "css3",
+        "javascript",
+        "react",
+        "next.js",
+        "nextjs",
+        "bootstrap",
+        "ui"
+      ],
+      "priority": 1.1
+    },
+    {
+      "id": "tech-mobile",
+      "title": "Mobile development technologies",
+      "summary": "WonderTech builds mobile experiences with React Native and Expo.",
+      "content": "WonderTech Solutions mobile development technologies include React Native and Expo. These technologies support cross-platform mobile application development for business and product needs.",
+      "keywords": [
+        "mobile",
+        "react native",
+        "expo",
+        "app",
+        "ios",
+        "android"
+      ],
+      "priority": 1.1
+    },
+    {
+      "id": "tech-ai",
+      "title": "Artificial intelligence technologies",
+      "summary": "WonderTech works with LangChain, LangGraph, LLMs, RAG and AI agents.",
+      "content": "WonderTech Solutions artificial intelligence technologies include LangChain, LangGraph, large language models, Retrieval-Augmented Generation (RAG) and AI agents. These technologies support chatbots, knowledge retrieval systems, generative AI features and agentic workflows.",
+      "keywords": [
+        "langchain",
+        "langgraph",
+        "llm",
+        "large language models",
+        "rag",
+        "ai agents",
+        "ai stack"
+      ],
+      "priority": 1.15
+    },
+    {
+      "id": "tech-automation",
+      "title": "Automation and integration technologies",
+      "summary": "WonderTech uses n8n, API integrations and workflow automation.",
+      "content": "WonderTech Solutions automation and integration technologies include n8n, API integrations and workflow automation. These technologies help connect systems and automate repetitive business processes.",
+      "keywords": [
+        "n8n",
+        "automation tools",
+        "api integrations",
+        "workflow automation",
+        "integration"
+      ],
+      "priority": 1.1
+    },
+    {
+      "id": "tech-data",
+      "title": "Data and database technologies",
+      "summary": "WonderTech works with MySQL, PostgreSQL, SQL, Power BI and data analytics.",
+      "content": "WonderTech Solutions data and database technologies include MySQL, PostgreSQL, SQL, Power BI and data analytics. These technologies support data storage, analysis, dashboards and reporting.",
+      "keywords": [
+        "mysql",
+        "postgresql",
+        "sql",
+        "power bi",
+        "data analytics",
+        "database",
+        "dashboard"
+      ],
+      "priority": 1.1
+    }
+  ]
+}

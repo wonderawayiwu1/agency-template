@@ -1,0 +1,11 @@
+# Netlify configuration for WonderTech Solutions static site
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# Serve the custom 404 page for missing routes.
+# Netlify Functions under /.netlify/functions/* are handled separately.
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

@@ -1,0 +1,122 @@
+{
+  "id": "services",
+  "category": "services",
+  "version": "1.0.0",
+  "entries": [
+    {
+      "id": "service-software-engineering",
+      "title": "Software Engineering",
+      "summary": "WonderTech designs and builds websites, web apps, mobile apps, custom software and APIs.",
+      "content": "WonderTech Solutions Software Engineering covers business website development, web application development, mobile application development, custom business software, and API development and integration. The team designs and builds reliable digital products and custom software that help businesses operate, serve customers and scale. Problems addressed include outdated digital presence, software that does not fit business workflows, missing online platforms and disconnected tools. Possible applications include company websites, customer portals, internal business systems, mobile apps and API-connected platforms. Relevant technologies include PHP, Laravel, JavaScript, Next.js, React Native and FastAPI. Related services include Artificial Intelligence, Business Automation and Data Intelligence.",
+      "keywords": [
+        "software engineering",
+        "website",
+        "website development",
+        "web application",
+        "mobile app",
+        "mobile application",
+        "custom software",
+        "api",
+        "business website",
+        "ghana website"
+      ],
+      "relatedServices": [
+        "service-artificial-intelligence",
+        "service-business-automation",
+        "service-data-intelligence"
+      ],
+      "technologies": [
+        "PHP",
+        "Laravel",
+        "JavaScript",
+        "Next.js",
+        "React Native",
+        "FastAPI"
+      ],
+      "priority": 1.25
+    },
+    {
+      "id": "service-artificial-intelligence",
+      "title": "Artificial Intelligence",
+      "summary": "WonderTech integrates generative AI, chatbots, RAG systems, AI agents and AI-powered applications.",
+      "content": "WonderTech Solutions Artificial Intelligence services include generative AI integration, AI chatbot development, Retrieval-Augmented Generation (RAG), AI agents and agentic AI systems, and AI-powered applications. WonderTech integrates intelligent AI capabilities into products and business operations to create smarter digital experiences. Problems addressed include slow customer support, repetitive enquiry handling and limited access to business knowledge. Possible applications include website chat assistants, knowledge-based support bots, AI features inside business software and agent-assisted workflows. Relevant technologies include Python, LangChain, LangGraph, FastAPI and large language models. Related services include Software Engineering and Business Automation.",
+      "keywords": [
+        "artificial intelligence",
+        "ai",
+        "chatbot",
+        "rag",
+        "retrieval-augmented generation",
+        "ai agents",
+        "generative ai",
+        "llm",
+        "ai integration"
+      ],
+      "relatedServices": [
+        "service-software-engineering",
+        "service-business-automation"
+      ],
+      "technologies": [
+        "Python",
+        "LangChain",
+        "LangGraph",
+        "FastAPI",
+        "LLMs",
+        "RAG"
+      ],
+      "priority": 1.25
+    },
+    {
+      "id": "service-business-automation",
+      "title": "Business Automation",
+      "summary": "WonderTech helps organisations automate workflows, connect systems and reduce repetitive work.",
+      "content": "WonderTech Solutions Business Automation includes business workflow automation, system integration, automated customer enquiry handling, automated reporting and notifications, and AI-assisted business processes. WonderTech helps organisations reduce repetitive work, connect their systems and improve operational efficiency through intelligent automation. Conventional process automation and optional AI-assisted workflows are applied only where they add clear value. Problems addressed include too much manual work, duplicate data entry and disconnected systems. Possible applications include enquiry routing, notifications, reporting pipelines and integrated business workflows. Related services include Artificial Intelligence, Software Engineering and Data Intelligence.",
+      "keywords": [
+        "business automation",
+        "workflow automation",
+        "system integration",
+        "automate",
+        "n8n",
+        "notifications",
+        "manual work",
+        "process automation"
+      ],
+      "relatedServices": [
+        "service-artificial-intelligence",
+        "service-software-engineering",
+        "service-data-intelligence"
+      ],
+      "technologies": [
+        "n8n",
+        "API Integrations",
+        "Workflow Automation"
+      ],
+      "priority": 1.2
+    },
+    {
+      "id": "service-data-intelligence",
+      "title": "Data Intelligence",
+      "summary": "WonderTech turns business data into analysis, Power BI dashboards and actionable insights.",
+      "content": "WonderTech Solutions Data Intelligence includes data cleaning and preparation, data analysis, Power BI dashboard development, business intelligence and automated reporting. WonderTech transforms business data into meaningful insights that support better decisions and improved performance. Problems addressed include poor business visibility and data that is difficult to interpret. Possible applications include sales dashboards, operational reports, cleaned datasets and recurring automated reports. Relevant technologies include Python, SQL and Power BI. Related services include Business Automation and Software Engineering.",
+      "keywords": [
+        "data intelligence",
+        "data analytics",
+        "power bi",
+        "dashboard",
+        "business intelligence",
+        "reporting",
+        "sql",
+        "data analysis"
+      ],
+      "relatedServices": [
+        "service-business-automation",
+        "service-software-engineering"
+      ],
+      "technologies": [
+        "Python",
+        "SQL",
+        "Power BI"
+      ],
+      "priority": 1.2
+    }
+  ]
+}

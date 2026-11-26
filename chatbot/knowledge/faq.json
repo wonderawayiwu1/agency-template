@@ -1,0 +1,166 @@
+{
+  "id": "faq",
+  "category": "faq",
+  "version": "1.0.0",
+  "entries": [
+    {
+      "id": "faq-what-wondertech-does",
+      "title": "What does WonderTech Solutions do?",
+      "summary": "WonderTech builds software, AI, automation and data solutions for businesses.",
+      "content": "WonderTech Solutions is a technology and software engineering company that offers software development, artificial intelligence, business automation and data intelligence solutions. It combines software engineering, AI and digital innovation to build practical technology for businesses in Ghana and internationally.",
+      "keywords": [
+        "what does wondertech do",
+        "about wondertech",
+        "who are you",
+        "company overview"
+      ],
+      "priority": 1.35
+    },
+    {
+      "id": "faq-websites",
+      "title": "What types of websites can WonderTech build?",
+      "summary": "WonderTech builds business websites and related web experiences.",
+      "content": "WonderTech Solutions builds business websites as part of its Software Engineering services. This includes business website design and development intended to help organisations present services, attract visitors and support digital engagement. Related work can include web applications when a website alone is not enough.",
+      "keywords": [
+        "websites",
+        "website types",
+        "business website",
+        "web design"
+      ],
+      "priority": 1.2
+    },
+    {
+      "id": "faq-custom-apps",
+      "title": "Can WonderTech develop custom business applications?",
+      "summary": "Yes. WonderTech develops custom business software and web applications.",
+      "content": "Yes. WonderTech Solutions develops custom business software and web applications as part of Software Engineering. These solutions are designed around business workflows rather than forcing organisations to adapt to generic software.",
+      "keywords": [
+        "custom business applications",
+        "custom software",
+        "web application",
+        "bespoke"
+      ],
+      "priority": 1.2
+    },
+    {
+      "id": "faq-mobile-apps",
+      "title": "Does WonderTech develop mobile applications?",
+      "summary": "Yes. WonderTech develops mobile applications using React Native and Expo.",
+      "content": "Yes. WonderTech Solutions offers mobile application development. Mobile work is supported with technologies such as React Native and Expo.",
+      "keywords": [
+        "mobile applications",
+        "mobile apps",
+        "android",
+        "ios",
+        "react native"
+      ],
+      "priority": 1.2
+    },
+    {
+      "id": "faq-ai-integration",
+      "title": "Can WonderTech integrate AI into existing systems?",
+      "summary": "Yes. WonderTech integrates generative AI, chatbots, RAG and AI agents into products and operations.",
+      "content": "Yes. WonderTech Solutions can integrate artificial intelligence into products and business operations. This includes generative AI integration, AI chatbot development, Retrieval-Augmented Generation (RAG), AI agents and AI-powered applications. Suitability depends on the system and goals, which should be discussed with WonderTech.",
+      "keywords": [
+        "integrate ai",
+        "existing systems",
+        "ai integration",
+        "add chatbot"
+      ],
+      "priority": 1.25
+    },
+    {
+      "id": "faq-what-is-rag",
+      "title": "What is a RAG chatbot?",
+      "summary": "A RAG chatbot answers using retrieved knowledge instead of relying only on general model memory.",
+      "content": "A Retrieval-Augmented Generation (RAG) chatbot retrieves relevant information from a knowledge source and uses that context to generate answers. WonderTech Solutions builds RAG-powered chatbots so responses can stay grounded in company or product information. FreeCoat Ghana is an example of client work that included RAG-powered chatbot integration.",
+      "keywords": [
+        "what is rag",
+        "rag chatbot",
+        "retrieval-augmented generation",
+        "knowledge chatbot"
+      ],
+      "priority": 1.3
+    },
+    {
+      "id": "faq-automation",
+      "title": "Can WonderTech automate business processes?",
+      "summary": "Yes. WonderTech offers workflow automation, integrations and AI-assisted processes.",
+      "content": "Yes. WonderTech Solutions offers Business Automation services including business workflow automation, system integration, automated customer enquiry handling, automated reporting and notifications, and AI-assisted business processes where they add clear value.",
+      "keywords": [
+        "automate business processes",
+        "workflow",
+        "automation",
+        "n8n"
+      ],
+      "priority": 1.2
+    },
+    {
+      "id": "faq-power-bi",
+      "title": "Does WonderTech build Power BI dashboards?",
+      "summary": "Yes. Power BI dashboard development is part of Data Intelligence.",
+      "content": "Yes. WonderTech Solutions builds Power BI dashboards as part of Data Intelligence services, alongside data cleaning and preparation, data analysis, business intelligence and automated reporting.",
+      "keywords": [
+        "power bi",
+        "dashboards",
+        "business intelligence",
+        "reporting"
+      ],
+      "priority": 1.2
+    },
+    {
+      "id": "faq-technologies",
+      "title": "What technologies does WonderTech use?",
+      "summary": "WonderTech uses modern backend, frontend, mobile, AI, automation and data technologies listed on the website.",
+      "content": "WonderTech Solutions works with technologies including PHP, Laravel, Python, FastAPI, REST APIs, HTML5, CSS3, JavaScript, React, Next.js, Bootstrap, React Native, Expo, LangChain, LangGraph, large language models, RAG, AI agents, n8n, API integrations, workflow automation, MySQL, PostgreSQL, SQL, Power BI and data analytics. The assistant should not invent certifications or years of experience.",
+      "keywords": [
+        "technologies",
+        "tech stack",
+        "tools",
+        "frameworks",
+        "languages"
+      ],
+      "priority": 1.2
+    },
+    {
+      "id": "faq-start-project",
+      "title": "How do I start a project?",
+      "summary": "Use the website contact form, email or WhatsApp to share your project idea.",
+      "content": "To start a project, use the WonderTech Solutions contact form on the website, email wonderawayiwu@gmail.com, or message WhatsApp at +233546004395. Share what you want to build and the problem you need solved. Pricing and timelines are confirmed directly with WonderTech and should not be invented by the assistant.",
+      "keywords": [
+        "start a project",
+        "get started",
+        "hire wondertech",
+        "begin project"
+      ],
+      "priority": 1.3
+    },
+    {
+      "id": "faq-contact",
+      "title": "How can I contact WonderTech?",
+      "summary": "Email wonderawayiwu@gmail.com or WhatsApp +233546004395.",
+      "content": "Contact WonderTech Solutions by email at wonderawayiwu@gmail.com or on WhatsApp at +233546004395 (https://wa.me/233546004395). You can also use the project enquiry form on the website contact section.",
+      "keywords": [
+        "contact",
+        "how to reach",
+        "phone",
+        "email",
+        "whatsapp"
+      ],
+      "priority": 1.35
+    },
+    {
+      "id": "faq-international-clients",
+      "title": "Does WonderTech work with international clients?",
+      "summary": "Yes. WonderTech works with clients in Ghana and internationally.",
+      "content": "Yes. WonderTech Solutions is based in Ghana and works with clients locally and internationally.",
+      "keywords": [
+        "international clients",
+        "outside ghana",
+        "remote",
+        "abroad"
+      ],
+      "priority": 1.2
+    }
+  ]
+}
