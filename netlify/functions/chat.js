@@ -182,7 +182,7 @@ async function generateWithGroq(message, matches) {
   const apiKey = process.env.GROQ_API_KEY;
   if (!apiKey || typeof fetch !== 'function') return null;
 
-  const model = process.env.GROQ_MODEL || 'llama-3.1-8b-instant';
+  const model = process.env.GROQ_MODEL || 'openai/gpt-oss-20b';
   const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST',
     headers: {
@@ -192,7 +192,7 @@ async function generateWithGroq(message, matches) {
     body: JSON.stringify({
       model,
       temperature: 0.3,
-      max_tokens: 320,
+      max_tokens: 650,
       messages: [
         { role: 'system', content: buildSystemPrompt(matches) },
         { role: 'user', content: message }
