@@ -1,7 +1,6 @@
 // ============================================
-// WonderTech Solutions — Interactions
+// WonderTech Solutions — Interactions v3.0
 // ============================================
-// Version: 2.0.0
 
 document.addEventListener('DOMContentLoaded', () => {
     Navigation.init();
@@ -9,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     ParallaxEffects.init();
     FormHandler.init();
     SmoothAnchors.init();
+    ConversionTriggers.init();
     MagneticButtons.init();
     updateFooterYear();
 });
@@ -29,7 +29,7 @@ const Navigation = {
         this.navToggle = document.querySelector('#navToggle');
         this.navMenu = document.querySelector('.nav-menu') || document.querySelector('#primaryNav');
         this.navLinks = document.querySelectorAll('.nav-link');
-        this.sections = document.querySelectorAll('section[id]');
+        this.sections = document.querySelectorAll('main > section[id]');
         this.prefersReducedMotion = prefersReducedMotion();
         this.scrollTicking = false;
         this.lastFocusedBeforeMenu = null;
@@ -78,7 +78,7 @@ const Navigation = {
     handleScroll() {
         if (!this.header) return;
 
-        if (window.scrollY > 40) {
+        if (window.scrollY > 36) {
             this.header.classList.add('scrolled');
         } else {
             this.header.classList.remove('scrolled');
@@ -90,16 +90,14 @@ const Navigation = {
     updateActiveLink() {
         if (!this.sections.length || !this.navLinks.length) return;
 
-        const scrollPos = window.scrollY + 200;
+        const scrollPos = window.scrollY + 180;
         let currentId = null;
 
         this.sections.forEach((section) => {
             const top = section.offsetTop;
             const height = section.offsetHeight;
-            const id = section.id;
-
             if (scrollPos >= top && scrollPos < top + height) {
-                currentId = id;
+                currentId = section.id;
             }
         });
 
@@ -139,8 +137,7 @@ const Navigation = {
 
     toggleMenu() {
         if (!this.navMenu) return;
-        const willOpen = !this.navMenu.classList.contains('active');
-        this.setMenuState(willOpen);
+        this.setMenuState(!this.navMenu.classList.contains('active'));
     },
 
     closeMenu() {
@@ -220,12 +217,12 @@ const ScrollAnimations = {
             });
         }, {
             root: null,
-            rootMargin: '0px',
-            threshold: 0.1
+            rootMargin: '0px 0px -30px 0px',
+            threshold: 0.08
         });
 
         this.animatedElements.forEach((el, index) => {
-            el.dataset.delay = String((index % 6) * 80);
+            el.dataset.delay = String((index % 5) * 70);
             observer.observe(el);
         });
     }
@@ -259,11 +256,11 @@ const ParallaxEffects = {
                 const x = (latestEvent.clientX - rect.left) / rect.width - 0.5;
                 const y = (latestEvent.clientY - rect.top) / rect.height - 0.5;
 
-                visual.style.setProperty('--parallax-x', `${x * 10}px`);
-                visual.style.setProperty('--parallax-y', `${y * 8}px`);
+                visual.style.setProperty('--parallax-x', `${x * 8}px`);
+                visual.style.setProperty('--parallax-y', `${y * 6}px`);
 
                 floatCards.forEach((card, index) => {
-                    const speed = (index + 1) * 8;
+                    const speed = (index + 1) * 7;
                     card.style.setProperty('--parallax-x', `${x * speed}px`);
                     card.style.setProperty('--parallax-y', `${y * speed}px`);
                 });
@@ -278,6 +275,35 @@ const ParallaxEffects = {
             floatCards.forEach((card) => {
                 card.style.setProperty('--parallax-x', '0px');
                 card.style.setProperty('--parallax-y', '0px');
+            });
+        });
+    }
+};
+
+// ============================================
+// Smart Conversion Triggers (Service Pre-fill & Live AI Demo)
+// ============================================
+const ConversionTriggers = {
+    init() {
+        const serviceSelect = document.querySelector('#service');
+
+        document.querySelectorAll('[data-select-service]').forEach((trigger) => {
+            trigger.addEventListener('click', () => {
+                const targetValue = trigger.getAttribute('data-select-service');
+                if (serviceSelect && targetValue) {
+                    serviceSelect.value = targetValue;
+                    serviceSelect.classList.add('is-highlighted');
+                    setTimeout(() => serviceSelect.classList.remove('is-highlighted'), 1400);
+                }
+            });
+        });
+
+        document.querySelectorAll('[data-open-chat]').forEach((btn) => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                if (window.WonderTechChatbot && typeof window.WonderTechChatbot.open === 'function') {
+                    window.WonderTechChatbot.open();
+                }
             });
         });
     }
@@ -370,7 +396,7 @@ const FormHandler = {
 
         if (isLocalPreview) {
             this.setStatus(
-                'Local preview detected — Netlify Forms activates automatically once deployed to Netlify. For live enquiries now, email wonderawayiwu@gmail.com or message WhatsApp +233 54 600 4395.',
+                'Local preview detected — Netlify Forms activates automatically on wondertechgh.netlify.app. For live enquiries now, email wonderawayiwu@gmail.com or message WhatsApp +233 54 600 4395.',
                 'info'
             );
             return;
@@ -443,7 +469,7 @@ const SmoothAnchors = {
 };
 
 // ============================================
-// Magnetic Button Effect
+// Subtle Magnetic Button Effect
 // ============================================
 const MagneticButtons = {
     init() {
@@ -468,13 +494,13 @@ const MagneticButtons = {
                     const rect = btn.getBoundingClientRect();
                     const x = latestEvent.clientX - rect.left - rect.width / 2;
                     const y = latestEvent.clientY - rect.top - rect.height / 2;
-                    btn.style.transform = `translate(${x * 0.16}px, ${y * 0.16}px)`;
+                    btn.style.transform = `translate(${x * 0.12}px, ${y * 0.12}px)`;
                     ticking = false;
                 });
             }, { passive: true });
 
             btn.addEventListener('mouseleave', () => {
-                btn.style.transform = 'translate(0, 0)';
+                btn.style.transform = '';
             });
         });
     }
